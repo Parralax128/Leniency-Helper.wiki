@@ -2,4 +2,5 @@
 
 ## Tweaks
 [**Auto Slowfall**](Auto-Slowfall)
-[**Auto Slowfall**](Backwards-speed-retention)
+
+[**Backwards speed retention**](Backwards-speed-retention)
