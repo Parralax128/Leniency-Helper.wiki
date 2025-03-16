@@ -1,4 +1,4 @@
 [**Home**](Home)
 
-##Tweaks
-[**Auto Slowfall**](Auto Slowfall)
+## Tweaks
+[**Auto Slowfall**](Auto-Slowfall)
