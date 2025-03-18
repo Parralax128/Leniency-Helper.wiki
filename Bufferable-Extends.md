@@ -11,4 +11,4 @@ The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check ret
 - player `dashRefillCooldownTimer` is less than jump buffertime
 - player will be on ground when their `dashRefillCooldownTimer` less than or equal to 0
 - jump is not performed in first 2 frames of dash
-- if `dashRefillCooldownTimer` is less than or equal to 0, player can physically refill their dash
+- if `dashRefillCooldownTimer` is less than or equal to 0, player can physically refill their dash (`RefillDash` method returns true)
