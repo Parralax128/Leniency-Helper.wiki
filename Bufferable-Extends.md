@@ -5,7 +5,7 @@ Makes jump timing for extended supers/hypers bufferable.
 Sometimes even gm+ players can fail at extending tech, and the more dense gameplay, the easier it is to fail. So the tweak makes extended tech more convenient, especially for input-dense maps.
 
 ### Implementation
-The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check returns false, super/hyper isn't performed at the current frame, so the jump input is buffered (in case jump button is still held). The check itself returns _false_ if several conditions are passed:
+The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check returns false, super/hyper isn't performed at the current frame, so the jump input is buffered (in case jump button is still held).   The check itself returns _false_ if several conditions are passed:
 - player dashes amount is less than player `MaxDashes`
 - ground refills are enabled
 - player `dashRefillCooldownTimer` is less than jump buffertime
