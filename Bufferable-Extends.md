@@ -9,6 +9,6 @@ The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check ret
 - player dashes amount is less than player `MaxDashes`
 - ground refills are enabled
 - player `dashRefillCooldownTimer` is less than jump buffertime
-- player will be on ground when their `dashRefillCooldownTimer` less than or equal to 0
+- player will be on ground when their `dashRefillCooldownTimer` is less than or equal to 0
 - jump is not performed in first 2 frames of dash
-- `dashRefillCooldownTimer` is greater than 0 or player is able to refill their dash (`RefillDash` method returns true)
+- player is cannot physically refill their dash (`RefillDash` method returns false) while `dashRefillCooldownTimer` is less than or equal to 0
