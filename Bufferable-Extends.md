@@ -13,4 +13,4 @@ The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check ret
 - jump is not performed in first 2 frames of dash
 The check returns true if player cannot physically refill their dash (`RefillDash` method returns false) while `dashRefillCooldownTimer` is less than or equal to 0 (or if 1 or more conditions for _false_ result isn't passed)
 
-(Source code link)[https://github.com/Parralax128/Leniency-Helper/blob/fae13e270f70bf6ad79b55bed05774b68c4f9bb2/Source/Tweaks/BufferableExtends.cs]
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/fae13e270f70bf6ad79b55bed05774b68c4f9bb2/Source/Tweaks/BufferableExtends.cs)
