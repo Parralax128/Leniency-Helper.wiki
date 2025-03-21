@@ -1,11 +1,11 @@
 ### General info
-<span style="color:red"> Makes jump timing for extended tech (supers/hypers) bufferable</span>.
+Makes jump timing for extended tech (supers/hypers) bufferable.
 
 ### Purpose
 Accidental unextended tech sometimes makes gameplay frustrating, especially in input-dense maps.
 
 ### Settings
-**_Force wait for refill_** - if enabled, the tweak bypasses all additional checks, cancelling supers/hypers unless a dash is refilled.
+<ins>Force wait for refill</ins> - if enabled, the tweak bypasses all additional checks, cancelling supers/hypers unless a dash is refilled.
 
 ### Implementation
 The tweak adds a custom check before `SuperJump` in `DashUpdate`. If this check returns _false_, super/hyper won't be performed at the current frame, thus jump could be buffered (unless the jump button is released). The check itself returns _true_ under one of the following conditions:
@@ -17,6 +17,6 @@ The tweak adds a custom check before `SuperJump` in `DashUpdate`. If this check 
 - player cannot physically refill their dash (`RefillDash` method returns false) while `dashRefillCooldownTimer` is negative or equal to 0 (or if at least one of conditions above isn't passed)  
 _Handles cases where dash refill can't happen due to other helpers._
 
-Enabling **_Force wait for refill_** setting leaves only the dash count check.
+Enabling <ins>Force wait for refill</ins> setting leaves only the dash count check.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/fae13e270f70bf6ad79b55bed05774b68c4f9bb2/Source/Tweaks/BufferableExtends.cs)
