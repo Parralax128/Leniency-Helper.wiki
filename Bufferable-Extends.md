@@ -1,5 +1,5 @@
 ### General info
-{#ff1144}Makes{#} jump timing for extended tech (supers/hypers) bufferable.
+Makes jump timing for extended tech (supers/hypers) bufferable.
 
 ### Purpose
 Accidental unextended tech sometimes makes gameplay frustrating, especially in input-dense maps.
