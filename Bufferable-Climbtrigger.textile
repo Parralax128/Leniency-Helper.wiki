@@ -6,7 +6,7 @@ In vanilla blocks can be triggered by grabbing, which requires player entering c
 
 ### Settings
 **Disable instant upward climb-activation**  
-\      if enabled, the tweak will trigger blocks only on climb-jumps.
+    if enabled, the tweak will trigger blocks only on climb-jumps.
 
 ### Implementation
 Firstly, the tweak changes `WallJumpCheck` method in order to get an exact `Solid` player can wall jump off now. Then this `Solid` gets a `ForceRideComponent` on climb-jumps. The component can also be given if the only thing that doesn't allow player (in `Normal state`) to grab the solid  is their `Speed.Y` being less than 0 (in Celeste negative Y-values mean up direction).
