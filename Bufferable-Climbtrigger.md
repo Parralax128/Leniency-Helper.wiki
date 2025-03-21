@@ -1,4 +1,4 @@
-### General Info
+### General info
 Allows to trigger blocks despite flying up and to directly trigger them on climb-jumps.
 
 ### Purpose
