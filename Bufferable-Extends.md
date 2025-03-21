@@ -4,14 +4,19 @@ Makes jump timing for extended tech (supers/hypers) bufferable.
 ### Purpose
 Accidental unextended tech sometimes makes gameplay frustrating, especially in input-dense maps.
 
-### Implementation
-The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check returns false, super/hyper isn't performed at the current frame, so the jump input is buffered (in case jump button is still held). The check itself returns _false_ if several conditions are passed:
-- player dashes amount is less than player `MaxDashes`
-- ground refills are enabled
-- player `dashRefillCooldownTimer` is less than jump buffertime
-- player will be on ground when their `dashRefillCooldownTimer` is less than or equal to 0
-- jump is not performed in first 2 frames of dash  
+### Settings
+**_Force wait for refill_** - if enabled, the tweak bypasses all additional checks, cancelling supers/hypers unless a dash is refilled.
 
-The check returns _true_ if player cannot physically refill their dash (`RefillDash` method returns false) while `dashRefillCooldownTimer` is less than or equal to 0 (or if 1 or more conditions for _false_ result isn't passed)
+### Implementation
+The tweak adds a custom check before `SuperJump` in `DashUpdate`. If this check returns _false_, super/hyper won't be performed at the current frame, thus jump could be buffered (unless the jump button is released). The check itself returns _true_ under one of the following conditions:
+- dash count is at least equal to `MaxDashes`
+- ground refills are disabled
+- `dashRefillCooldownTimer` is at least equal to jump buffertime
+- player won't be on ground the moment `dashRefillCooldownTimer` becomes negative or equal to 0 (there is no ground to refill a dash off)
+- super/hyper is performed during first 2 frames of a dash
+- player cannot physically refill their dash (`RefillDash` method returns false) while `dashRefillCooldownTimer` is negative or equal to 0 (or if at least one of conditions above isn't passed)  
+_Handles cases where dash refill can't happen due to other helpers._
+
+Enabling **_Force wait for refill_** setting leaves only the dash count check.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/fae13e270f70bf6ad79b55bed05774b68c4f9bb2/Source/Tweaks/BufferableExtends.cs)
