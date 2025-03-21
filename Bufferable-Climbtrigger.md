@@ -4,7 +4,7 @@ Allows to trigger blocks despite flying up and to directly trigger them on climb
 ### Purpose
 In vanilla blocks can be triggered by grabbing, which requires player entering climb state, which can be gained unless player is flying up. Buffering climb-jumps quite often causes blocks to not be triggered, which is usually unintended in maps that don't base on slow gameplay. The tweak allows to trigger blocks even if player is flying up or directly on climb-jumps.
 
-###Settings  
+### Settings
 **Disable instant upward climb-activation**: if enabled, the tweak will trigger blocks only on climb-jumps.
 
 ### Implementation
