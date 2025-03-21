@@ -1,8 +1,8 @@
 ### General info
-Makes jump timing for extended supers/hypers bufferable.
+Makes jump timing for extended tech (supers/hypers) bufferable.
 
 ### Purpose
-Input-dense gameplay tends to have high input density
+Accidental unextended tech sometimes makes gameplay frustrating, especially in input-dense maps.
 
 ### Implementation
 The tweak adds custom check before `SuperJump` in `DashUpdate`. If the check returns false, super/hyper isn't performed at the current frame, so the jump input is buffered (in case jump button is still held). The check itself returns _false_ if several conditions are passed:
