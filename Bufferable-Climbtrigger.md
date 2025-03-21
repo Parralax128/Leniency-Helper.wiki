@@ -5,7 +5,8 @@ Allows to trigger blocks despite flying up and to directly trigger them on climb
 In vanilla blocks can be triggered by grabbing, which requires player entering climb state, which can be gained unless player is flying up. Buffering climb-jumps quite often causes blocks to not be triggered, which is usually unintended in maps that don't base on slow gameplay. The tweak allows to trigger blocks even if player is flying up or directly on climb-jumps.
 
 ### Settings
-**Disable instant upward climb-activation**: if enabled, the tweak will trigger blocks only on climb-jumps.
+**Disable instant upward climb-activation**  
+    if enabled, the tweak will trigger blocks only on climb-jumps.
 
 ### Implementation
 Firstly, the tweak changes `WallJumpCheck` method in order to get an exact `Solid` player can wall jump off now. Then this `Solid` gets a `ForceRideComponent` on climb-jumps. The component can also be given if the only thing that doesn't allow player (in `Normal state`) to grab the solid  is their `Speed.Y` being less than 0 (in Celeste negative Y-values mean up direction).
