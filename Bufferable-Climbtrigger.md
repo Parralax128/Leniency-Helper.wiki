@@ -1,5 +1,5 @@
 ### General info
-Forces block triggering on climbjumps and while flying up.
+Forces block triggering on climbjumps and while flying up or dashing.
 
 ### Purpose
 There are unfavorable cases related to block triggering:
@@ -7,7 +7,7 @@ There are unfavorable cases related to block triggering:
 - Block triggering don't happen during the dash
 - Buffered climbjumps can be performed on 3px distance from the block which often cancels block triggering
 
-Both of those are often unintended by mappers.
+All of those are often unintended by mappers.
 
 ### Settings
 - **_Climbtrigger on Dash_** - allows block triggering during the dash
