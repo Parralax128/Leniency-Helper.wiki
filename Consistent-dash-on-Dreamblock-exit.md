@@ -1,5 +1,5 @@
 ### General info
-Moves player 4px away from dreamblock on exit, non-reliant on player speed, so player cannot die from spikes but can wallbounce of the dreamblock.
+Moves player 4px away from dreamblock on exit, non-reliant on player speed, so player cannot die from spikes but can wallbounce off the dreamblock.
 
 ### Purpose
 Buffered vertical dashes on dreamblock exit can be inconsistent.
