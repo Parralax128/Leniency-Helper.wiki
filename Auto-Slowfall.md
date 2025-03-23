@@ -3,7 +3,7 @@ Auto Slowfall forces full-height for all jumps and bounces.
 
 ### Purpose
 Accidental short-jumping is often an issue in some maps:
-* moce-likes tend to force full-jumping, which is usually performed by permanently holding an additional Jump button
+* moce-likes tend to force full-jumping, which is usually performed by permanently holding an additional jump button
 * input dense techspam sometimes gets unnecessary precise when a mapper accidentally forces a suboptimal move
 
 ### Implementation
