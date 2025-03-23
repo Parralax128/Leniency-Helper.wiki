@@ -10,8 +10,8 @@ There are unfavorable cases related to block triggering:
 Both of those are often unintended by mappers.
 
 ### Settings
-**_Climbtrigger on Dash_** - allows to trigger blocks during the dash
-**_Instant upward climb-activation_** - allows block triggering while flying up
+- **_Climbtrigger on Dash_** - allows to trigger blocks during the dash
+- **_Instant upward climb-activation_** - allows block triggering while flying up
 
 ### Implementation
 The tweak uses its own variable called `safeClimbtriggerDir` to define player `climbTriggerDir` (which represents left as -1, right as 1 and none as 0). `safeClimbtriggerDir` is set to vanilla `climbTriggerDir` when `ClimbTrigger` method is called, but it is also set to player `Facing` on climbjumps, `NormalUpdate` (if **_Instant upward climb-activation_** is enabled) and `DashUpdate` (if **_Climbtrigger on Dash_** setting is enabled). Then the tweak changes several methods that are used to check if the player is grabbing a `Solid`, so the methods act as if player was grabbing the `Solid` in case the solid is in wall jump check range and `safeClimbtriggerDir` is directed into the solid.
