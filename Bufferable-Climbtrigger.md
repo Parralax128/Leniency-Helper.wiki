@@ -14,8 +14,18 @@ All of those are often unintended by mappers.
 - <ins>Instant upward climb-activation</ins> - allows block triggering while flying up
 
 ### Implementation
-The tweak uses its own variable called `safeClimbtriggerDir` to define player `climbTriggerDir` (which represents left as -1, right as 1 and none as 0). `safeClimbtriggerDir` is set to vanilla `climbTriggerDir` when `ClimbTrigger` method is called, but it is also set to player `Facing` on climbjumps, `NormalUpdate` (if <ins>Instant upward climb-activation</ins> setting is enabled) and `DashUpdate` (if <ins>Climbtrigger on Dash</ins> setting is enabled). Then the tweak changes several methods that are used to check if the player is grabbing a `Solid`, so the methods act as if player was grabbing the `Solid` in case the solid is in wall jump check range and `safeClimbtriggerDir` is directed into the solid.
+The tweak uses its own variable called `safeClimbtriggerDir` to define player's `climbTriggerDir` (which represents left as -1, right as 1 and none as 0). This variable sets its value to:
+- a vanilla `climbTriggerDir` on `ClimbTrigger` method call
+- a player's `Facing` on climbjumps, on `NormalUpdate` while <ins>Instant upward climb-activation</ins> is enabled, and on `DashUpdate` while <ins>Climbtrigger on Dash</ins> is enabled.
 
-_P.S. Different solid use different methods to check if the player is grabbing them, so, unfortunately, the tweak isn't gonna work with custom-coded solids that don't use vanilla check methods._ 
+if `safeClimbtriggerDir` is directed into the solid
+
+Additionally, the tweak redefines responses of several methods related to solid rubbing:
+- `Player.IsRiding` returns true if `useOrigCheck` is false and `safeClimbtriggerDir` is directed into the solid
+- `GetPlayerClimbing` returns nearest player to the solid if `safeClimbtriggerDir` is directed into it
+- CoreBlock's `WindUpPlayerCheck` returns nearest player to the solid if `safeClimbtriggerDir` is directed into it
+- VivHelper coreblock
+
+_P.S. Different solid use different methods to check if the player is grabbing them, so, unfortunately, the tweak isn't gonna work with custom-coded solids that don't use vanilla check methods._
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/BufferableClimbtrigger.cs)
