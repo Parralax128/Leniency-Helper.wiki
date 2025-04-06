@@ -20,12 +20,11 @@ The tweak uses its own variable called `safeClimbtriggerDir` to define player's 
 
 if `safeClimbtriggerDir` is directed into the solid
 
-Additionally, the tweak redefines responses of several methods related to solid rubbing:
+Additionally, the tweak redefines responses of several methods related to solid grabbing:
 - `Player.IsRiding` returns true if `useOrigCheck` is false and `safeClimbtriggerDir` is directed into the solid
-- `GetPlayerClimbing` returns nearest player to the solid if `safeClimbtriggerDir` is directed into it
-- CoreBlock's `WindUpPlayerCheck` returns nearest player to the solid if `safeClimbtriggerDir` is directed into it
-- VivHelper coreblock
+- `GetPlayerClimbing`, vanilla and VivHelper CoreBlock's `WindUpPlayerCheck` return a nearest `Player` to the solid if `safeClimbtriggerDir` is directed into the solid
+`useOrigCheck` is set to _true_ during `MoveHExact` and `MoveVExact` methods in order to prevent blockboosting and riding overall when a player is not actually grabbing the block.
 
-_P.S. Different solid use different methods to check if the player is grabbing them, so, unfortunately, the tweak isn't gonna work with custom-coded solids that don't use vanilla check methods._
+_Different solid use different methods to check if the player is grabbing them, so, unfortunately, the tweak isn't gonna work with custom-coded solids that don't use vanilla check methods._
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/BufferableClimbtrigger.cs)
