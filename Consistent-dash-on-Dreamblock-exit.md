@@ -1,8 +1,8 @@
 ### General info
-Sets player's position to the 4th pixel from a dreamblock on its exit and resets the dash cooldown if required.
+Sets player's position to the 4th pixel from a dreamblock on its exit and resets dash cooldown if required.
 
 ### Purpose
-Buffered vertical dashes out of dreamblocks have a variable horizontal position, which can be undesired by a mapper because it ruins some setups, especially in a context of dream-wallbounces. 
+Buffered vertical dashes out of dreamblocks have a variable horizontal position, which can be undesired by a mapper because it ruins some setups, especially in a context of dream wallbounces.
 
 ### Settings
 <ins>Reset dash cooldown</ins> - allows instant dashing on dreamblock exit
