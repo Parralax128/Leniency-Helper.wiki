@@ -10,7 +10,7 @@ There are unfavorable cases related to block triggering:
 All of those are often unintended by mappers.
 
 ### Settings
-- <ins>Climbtrigger on Dash</ins> - allows block triggering during the dash
+- <ins>Climbtrigger on Dash</ins> - allows block triggering while dashing
 - <ins>Instant upward climb-activation</ins> - allows block triggering while flying up
 
 ### Implementation
