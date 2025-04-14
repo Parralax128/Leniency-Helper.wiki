@@ -11,4 +11,5 @@
 [**Custom Dashbounce timing**](Custom-Dashbounce-timing)  
 [**Dash Cooldown ignores Freezeframes**](Dash-Cooldown-ignores-Freezeframes)  
 [**Directional release Protection**](Directional-release-Protection)  
-[**Disable Backboost**](Disable-Backboost)
+[**Disable Backboost**](Disable-Backboost)  
+[**Disable Forcemove**](Disable-Forcemove)
