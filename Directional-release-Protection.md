@@ -5,6 +5,8 @@ Saves released dash aim and jump direction for <ins>Protection time</ins>.
 _wip_
 
 ### Settings
+- <ins>Protected jump direction</ins>
+- <ins>Protected dash direction</ins>
 - <ins>Protection time</ins>
 - <ins>Count time in frames</ins>
 
