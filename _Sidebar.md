@@ -15,4 +15,5 @@
 [**Disable Forcemove**](Disable-Forcemove)  
 [**Dynamic Corner correction**](Dynamic-Corner-correction)  
 [**Dynamic wall leniency**](Dynamic-wall-leniency)  
-[**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)
+[**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)  
+[**Force crouch demodash**](Force-crouch-demodash)
