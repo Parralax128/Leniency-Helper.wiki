@@ -16,5 +16,5 @@
 [**Dynamic Corner correction**](Dynamic-Corner-correction)  
 [**Dynamic wall leniency**](Dynamic-wall-leniency)  
 [**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)  
-[**Icewall increase wall leniency**](Icewall-increase-wall-leniency)
+[**Icewall increase wall leniency**](Icewall-increase-wall-leniency)  
 [**Force crouch demodash**](Force-crouch-demodash)
