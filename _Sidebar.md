@@ -1,4 +1,4 @@
-[**Home**](Home)
+### [**Home**](Home)
 
 ## Tweaks
 [**Auto Slowfall**](Auto-Slowfall)  
@@ -9,4 +9,5 @@
 [**Corner Wave leniency**](Corner-Wave-leniency)  
 [**Custom Buffer time**](Custom-Buffer-time)  
 [**Custom Dashbounce timing**](Custom-Dashbounce-timing)  
-[**Dash Cooldown ignores Freezeframes**](Dash-Cooldown-ignores-Freezeframes)
+[**Dash Cooldown ignores Freezeframes**](Dash-Cooldown-ignores-Freezeframes)  
+[**Directional release Protection**](Directional-release-Protection)
