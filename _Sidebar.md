@@ -8,3 +8,4 @@
 [**Consistent dash on Dreamblock exit**](Consistent-dash-on-Dreamblock-exit)  
 [**Corner Wave leniency**](Corner-Wave-leniency)  
 [**Custom Buffer time**](Custom-Buffer-time)
+[**Custom Dashbounce timing**](Custom-Dashbounce-timing)
