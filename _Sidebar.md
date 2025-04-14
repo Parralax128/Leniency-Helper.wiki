@@ -13,4 +13,5 @@
 [**Directional release Protection**](Directional-release-Protection)  
 [**Disable Backboost**](Disable-Backboost)  
 [**Disable Forcemove**](Disable-Forcemove)  
-[**Dynamic Corner correction**](Dynamic-Corner-correction)
+[**Dynamic Corner correction**](Dynamic-Corner-correction)  
+[**Dynamic wall leniency**](Dynamic-wall-leniency)
