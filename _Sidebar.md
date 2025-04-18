@@ -20,4 +20,5 @@
 [**Force crouch demodash**](Force-crouch-demodash)  
 [**Refill dash in Coyote**](Refill-dash-in-Coyote)  
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
-[**Retain speed Cornerboost**](Retain-speed-Cornerboost)
+[**Retain speed Cornerboost**](Retain-speed-Cornerboost)  
+[**Solid Blockboost protection**](Solid-Blockboost-protection)
