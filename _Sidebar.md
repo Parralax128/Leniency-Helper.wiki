@@ -19,4 +19,5 @@
 [**Icewall increase wall leniency**](Icewall-increase-wall-leniency)  
 [**Force crouch demodash**](Force-crouch-demodash)  
 [**Refill dash in Coyote**](Refill-dash-in-Coyote)  
-[**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)
+[**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
+[**Retain speed Cornerboost**](Retain-speed-Cornerboost)
