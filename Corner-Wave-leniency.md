@@ -12,6 +12,7 @@ The tweak cancels corner correction for diagonal dashes, which is the main cause
 Walljumps are interrupted to perform a wavedash or a jump when both conditions are fulfilled:
 - ground is detected within a distance player can cover in 2 frames
 - there are no spikes on the ground or <ins>Allow spiked floor</ins> is enabled
+
 The converted walljump recieves an ultraboost if possible, via `OnCollideV` method call, additionally the dash is refilled if it would be possible on ground. After the wavedash or jump the player is additionally moved up on a level of the detected floor.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/CornerWaveLeniency.cs)
