@@ -22,4 +22,6 @@
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
 [**Retain speed Cornerboost**](Retain-speed-Cornerboost)  
 [**Solid Blockboost protection**](Solid-Blockboost-protection)  
-[**Super over Walljump**](Super-over-Walljump)
+[**Super over Walljump**](Super-over-Walljump)  
+[**Wall Attraction**](Wall-Attraction)  
+[**Wall Coyote time**](Wall-Coyote-time)
