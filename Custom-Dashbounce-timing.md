@@ -5,7 +5,7 @@ Makes jump timing for dashbounces customizable.
 Dashbounces have a 2 frame a timing by default, which is quite tight. Extending can make them more consistent and usable in easier maps. Alternatively reducing their timing to 0 prevents accidental dashbounces.
 
 ### Settings
-- <ins>Timing</ins> - dash frame window
+- <ins>Timing</ins> - the dash frame window, 0.05s (3f) by default
 - <ins>Count time in frames</ins> - 
 
 ### Implementation
