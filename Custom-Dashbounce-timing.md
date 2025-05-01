@@ -2,7 +2,7 @@
 Makes jump timing for dashbounces customizable.
 
 ### Purpose
-Dashbounces have 2 frame a timing by default, which is quite tight. Extending can make them more consistent and usable in easier maps. Alternatively reducing their timing to 0 prevents accidental dashbounces.
+Dashbounces have a 2 frame a timing by default, which is quite tight. Extending can make them more consistent and usable in easier maps. Alternatively reducing their timing to 0 prevents accidental dashbounces.
 
 ### Setting
 - <ins>Timing</ins>
