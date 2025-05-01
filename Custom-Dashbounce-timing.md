@@ -9,6 +9,6 @@ Dashbounces have a 2 frame a timing by default, which is quite tight. Extending 
 - <ins>Count time in frames</ins>
 
 ### Implementation
-Basically, dashbounce timing is a gap between `varJumpTime` (which grants constant speed during the jump) and dash duration. The tweak runs `dashbounce timer` on wallbounces for <ins>Timing</ins> + dash time (0.2s). If the timer is greater the 0 by the end of the dash, `varJumpTimer` is set to 0.05s (grants default dashbounce height). If <ins>Timing</ins> is less than default 0.05s, `varJumpTimer` is set to it on wallbounce.
+Basically, dashbounce timing is a gap between `varJumpTime` (which grants constant speed during jumps) and dash duration. The tweak runs `dashbounce timer` on wallbounces for <ins>Timing</ins> + dash time (0.2s). If the timer is greater the 0 by the end of the dash, `varJumpTimer` is set to 0.05s (grants default dashbounce height). If <ins>Timing</ins> is less than default 0.05s, `varJumpTimer` is set to it on wallbounce.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/CustomDashbounceTiming.cs)
