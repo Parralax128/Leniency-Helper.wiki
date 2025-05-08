@@ -17,6 +17,7 @@
 [**Dynamic wall leniency**](Dynamic-wall-leniency)  
 [**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)  
 [**Icewall increase wall leniency**](Icewall-increase-wall-leniency)  
+[**Instant accelerated Jumps**](Instant-accelerated-Jumps)  
 [**Force crouch demodash**](Force-crouch-demodash)  
 [**Refill dash in Coyote**](Refill-dash-in-Coyote)  
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
