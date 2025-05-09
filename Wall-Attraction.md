@@ -1,5 +1,5 @@
 ### General info
-Attracts player to the wall if they are trying to grab it within a distance reliant on player's speed.
+Places player onto the wall if they are trying to grab it within coverable in <ins>Approach time</ins>.
 
 ### Purpose
 _wip_
