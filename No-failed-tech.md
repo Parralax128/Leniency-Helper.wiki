@@ -1,5 +1,5 @@
 ### General info
-Allows to perform supers/hypers for a little time after the dash.
+Allows to perform supers/hypers for a little time after the dash end.
 
 ### Purpose
 _wip_
