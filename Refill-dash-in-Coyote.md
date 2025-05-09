@@ -1,5 +1,5 @@
 ### General info
-Makes dash refillable after a few frames after leaving the ground.
+Makes dash refillable for a little time after leaving the ground.
 
 ### Purpose
 _wip_
