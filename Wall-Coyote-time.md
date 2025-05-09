@@ -1,5 +1,5 @@
 ### General info
-Adds special coyote time given by walls, which allows to perform walljumps, climbjumps and wallbounces for a little time after leaving the wall.
+Adds special coyote time given by walls, which allows to perform walljumps, climbjumps and wallbounces for <ins>Wall coyote time</ins> after leaving the wall.
 
 ### Purpose
 _wip_
