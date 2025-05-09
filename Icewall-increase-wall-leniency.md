@@ -1,11 +1,8 @@
 ### General info
-Makes icewalls grant additional wall leniency.
-
-### Purpose
-_wip_
+Increases walljump/wallbounce range from Ice walls by <ins>Additional wall leniency</ins>.
 
 ### Settings
-- <ins>Additional wall leniency</ins>
+<ins>Additional wall leniency</ins>
 
 ### Implementation
 _wip_
