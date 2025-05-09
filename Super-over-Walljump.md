@@ -1,5 +1,5 @@
 ### General info
-Prevents a walljump if it cancels a super.
+Prevents accidental walljumps in favor of buffered corner-corrected supers/demohypers.
 
 ### Purpose
 _wip_
