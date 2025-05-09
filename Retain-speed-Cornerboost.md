@@ -1,5 +1,5 @@
 ### General info
-Makes late cornerboosts preserve player's speed.
+Makes unbuffered cornerboosts possible by preserving player's speed for <ins>Retain time</ins>.
 
 ### Purpose
 _wip_
