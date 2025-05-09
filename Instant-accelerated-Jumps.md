@@ -1,5 +1,5 @@
 ### General info
-Sets the lowest player speed on jumps and bounces to the max walkspeed.
+Sets the lowest possible player speed on jumps and bounces to the max walkspeed (unless there are no horizontal directions held).
 
 ### Purpose
 _wip_
