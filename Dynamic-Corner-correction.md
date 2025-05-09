@@ -1,5 +1,5 @@
 ### General info
-Makes corner correction range depend on player speed.
+Extends corner correction range depending on player speed.
 
 ### Purpose
 _wip_
