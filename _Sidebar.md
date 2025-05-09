@@ -12,7 +12,7 @@
 [**Dash Cooldown ignores Freezeframes**](Dash-Cooldown-ignores-Freezeframes)  
 [**Directional release Protection**](Directional-release-Protection)  
 [**Disable Backboost**](Disable-Backboost)  
-[**Disable Forcemove**](Disable-Forcemove)  
+[**Disable forcemoved tech**](Disable-forcemove-tech)  
 [**Dynamic Corner correction**](Dynamic-Corner-correction)  
 [**Dynamic wall leniency**](Dynamic-wall-leniency)  
 [**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)  
