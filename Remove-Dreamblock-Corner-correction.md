@@ -1,5 +1,5 @@
 ### General info
-Corner correction now doesn't work for dreamblocks.
+Cancels corner correction onto dreamblocks.
 
 ### Purpose
 _wip_
