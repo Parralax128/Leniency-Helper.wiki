@@ -1,5 +1,5 @@
 ### General info
-Player no longer receives backboosts on throws.
+Player no longer receives backboostы on throws.
 
 ### Purpose
 _wip_
