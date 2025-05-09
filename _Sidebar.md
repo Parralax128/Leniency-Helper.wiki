@@ -20,7 +20,7 @@
 [**Icewall increase wall leniency**](Icewall-increase-wall-leniency)  
 [**Instant accelerated Jumps**](Instant-accelerated-Jumps)  
 [**No failed tech**](No-failed-tech)  
-[**Refill dash in Coyote**](Refill-dash-in-coyote)  
+[**Refill dash in-coyote**](Refill-dash-in---coyote)  
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
 [**Retain speed Cornerboost**](Retain-speed-Cornerboost)  
 [**Solid Blockboost protection**](Solid-Blockboost-protection)  
