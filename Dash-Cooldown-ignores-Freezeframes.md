@@ -1,5 +1,5 @@
 ### General info
-Cancels freezeframes' effect on real-time dash cooldown.
+Cancels freezeframes' effect on actual-time dash cooldown.
 
 ### Purpose
 _wip_
