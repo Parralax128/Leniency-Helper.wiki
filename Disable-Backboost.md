@@ -1,5 +1,5 @@
 ### General info
-Holdables no more give boost on throws.
+Player no longer receives backboost on throws.
 
 ### Purpose
 _wip_
