@@ -1,5 +1,5 @@
 ### General info
-Extends inputs' buffer timers on frame freeze (by freeze time) and on pick up (by pickup duration).
+Extends inputs' buffer timers on frame freeze (by freeze time) and on pickы up (by pickup durationы).
 
 ### Purpose
 _wip_
