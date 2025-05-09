@@ -1,5 +1,5 @@
 ### General info
-Makes wall leniency depend on player speed.
+Extends walljump/wallbounce range depending on player speed.
 
 ### Purpose
 _wip_
