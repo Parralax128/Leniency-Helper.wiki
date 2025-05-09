@@ -1,5 +1,5 @@
 ### General info
-Solids now save their blockboost for a little time after stopping.
+Makes solids able to grant blockboosts for a <ins>Protection time</ins> on stop.
 
 ### Purpose
 _wip_
