@@ -17,7 +17,7 @@
 [**Dynamic wall leniency**](Dynamic-wall-leniency)  
 [**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)  
 [**Force crouch demodash**](Force-crouch-demodash)  
-[**Icewall increase wall leniency**](Icewall-increase-wall-leniency)  
+[**Ice wall increase wall leniency**](Ice-wall-increase-wall-leniency)  
 [**Instant accelerated Jumps**](Instant-accelerated-Jumps)  
 [**No failed tech**](No-failed-tech)  
 [**Refill dash in-coyote**](Refill-dash-in‐coyote)  
