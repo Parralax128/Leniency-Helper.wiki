@@ -1,5 +1,5 @@
 ### General info
-Removes any forcemove given on spring bounces, walljumps, etc.
+In vanilla, forcemove is given to the player through spring bounces, walljumps and bird flies. While in forcemove, the player is unable to choose direction for jumps, air movement and holdable throws. The tweak removes this restriction.
 
 ### Purpose
 _wip_
@@ -7,4 +7,4 @@ _wip_
 ### Implementation
 _wip_
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DisableForceMove.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DisableForcemovedTech.cs)
