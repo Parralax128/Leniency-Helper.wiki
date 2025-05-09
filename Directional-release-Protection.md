@@ -1,5 +1,6 @@
 ### General info
-Saves released dash aim and jump direction for <ins>Protection time</ins>.
+Saves dash aim and jump direction for <ins>Protection time</ins> even if the directional inputs are released.  
+Dashes/jumps consume these saved inputs.
 
 ### Purpose
 _wip_
