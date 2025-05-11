@@ -1,5 +1,5 @@
 ### General info
-Makes manual (diagonal) dreamhypers have the same timing as demo-dreamhypers have.
+Makes manual (diagonal) dreamhypers have the same timing as demo-dreamhypers.
 
 ### Purpose
 _wip_
