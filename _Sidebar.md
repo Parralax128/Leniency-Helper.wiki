@@ -19,6 +19,7 @@
 [**Force crouch demodash**](Force-crouch-demodash)  
 [**Ice wall increase wall leniency**](Ice-wall-increase-wall-leniency)  
 [**Instant accelerated Jumps**](Instant-accelerated-Jumps)  
+[**Manual Dreamhyper leniency**](Manual-Dreamhyper-leniency)  
 [**No failed tech**](No-failed-tech)  
 [**Refill dash in-coyote**](Refill-dash-in‐coyote)  
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
