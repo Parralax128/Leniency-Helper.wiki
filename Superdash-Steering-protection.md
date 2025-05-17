@@ -1,5 +1,5 @@
 ### General info
-In vanilla superdashes can only steer if difference between input aim angle and current superdash angle is less than 90 degrees. The tweak removes this restriction.
+In vanilla, superdashes can only steer if the difference between aim and current superdash angles doesn't exceed 90 degrees. The tweak removes this restriction.
 
 ### Purpose
 _wip_
