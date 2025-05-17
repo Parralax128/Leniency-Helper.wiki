@@ -1,5 +1,5 @@
 ### General info
-_Manual_ dreamhypers are dreamhypers performed out of down-diagonal dashes. In vanilla, _manual_ dreamhypers become impossible as soon as the first frame of the dash ends. The tweak removes this restriction, sharing their timing with demo-dreamhypers.
+_Manual_ dreamhypers are dreamhypers performed out of down-diagonal dashes. In vanilla, _manual_ dreamhypers become impossible as soon as the first frame of the dash ends. The tweak removes this restriction, sharing their jump timing with demo-dreamhypers.
 
 ### Purpose
 _wip_
