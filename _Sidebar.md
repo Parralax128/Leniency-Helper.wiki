@@ -2,6 +2,7 @@
 
 ## Tweaks
 [**Auto Slowfall**](Auto-Slowfall)  
+[**Backboost Protection**](Backboost-Protection)  
 [**Backwards speed retention**](Backwards-speed-retention)  
 [**Bufferable Climbtrigger**](Bufferable-Climbtrigger)  
 [**Bufferable Extends**](Bufferable-Extends)  
