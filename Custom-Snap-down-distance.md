@@ -5,6 +5,12 @@ In vanilla, player can be snapped down to the ground during the dash within a di
 _wip_
 
 ### Settings
-- <ins></ins>
-- <ins></ins>
-- <ins></ins>
+- <ins>Static snap down distance</ins>
+- <ins>Dynamic snap down distance</ins>
+- <ins>Snap down timing</ins>
+- <ins>Count time in frames</ins>
+
+### Implementation
+_wip_
+
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/CustomSnapDownDistance.cs)
