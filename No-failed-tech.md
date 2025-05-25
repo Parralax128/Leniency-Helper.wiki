@@ -5,7 +5,8 @@ Allows to perform supers/hypers for a little time after the dash end.
 _wip_
 
 ### Settings
-<ins>Protected tech time</ins>
+- <ins>Protected tech time</ins>
+- <ins>Count time in frames</ins>
 
 ### Implementation
 _wip_
