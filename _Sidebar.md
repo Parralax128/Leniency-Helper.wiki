@@ -8,6 +8,7 @@
 [**Bufferable Extends**](Bufferable-Extends)  
 [**Consistent dash on Dreamblock exit**](Consistent-dash-on-Dreamblock-exit)  
 [**Corner Wave leniency**](Corner-Wave-leniency)  
+[**Consistent Wallboosters**](Consistent-Wallboosters)  
 [**Custom Buffer time**](Custom-Buffer-time)  
 [**Custom Dashbounce timing**](Custom-Dashbounce-timing)  
 [**Dash Cooldown ignores Freezeframes**](Dash-Cooldown-ignores-Freezeframes)  
