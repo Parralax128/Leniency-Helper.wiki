@@ -4,7 +4,9 @@ Makes Wall Boosters (wall conveyors) grant consistent speed and blockboost. Opti
 ### Purpose
 Wall boosters are extraordinarily inconsistent due to:
 - blockboost depending on the speed, which in turn is greatly affected by slow acceleration
-- resulting max-jump height depending on initial vertical position
+- resulting max-jump height depending on initial vertical position  
+(max-jumps are jumps off wallbooster's edge)
+
 These factors often cause insufficient or excessive jump height, which is often unintended by mappers.
 
 ### Settings
