@@ -38,4 +38,4 @@
 [**Setup Entity on respawn**](Setup-Entity-on-respawn)
 
 ## Controllers
-[**Throwable Ceiling-bump**](Throwable-Ceiling-bump)
+[**Throwable Ceiling‐bump**](Throwable-Ceiling‐bump)
