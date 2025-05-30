@@ -32,3 +32,6 @@
 [**Super over Walljump**](Super-over-Walljump)  
 [**Wall Attraction**](Wall-Attraction)  
 [**Wall Coyote time**](Wall-Coyote-time)
+
+## Triggers
+[**Consistent **]
