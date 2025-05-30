@@ -34,4 +34,5 @@
 [**Wall Coyote time**](Wall-Coyote-time)
 
 ## Triggers
-[**Consistent Theo Spinner Bounce**](Consistent-Theo-Spinner-Bounce)
+[**Consistent Theo Spinner Bounce**](Consistent-Theo-Spinner-Bounce)  
+[**Setup Entity on respawn**](Setup-Entity-on-respawn)
