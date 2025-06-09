@@ -27,6 +27,7 @@
 [**Refill dash in-coyote**](Refill-dash-in‐coyote)  
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
 [**Retain speed Cornerboost**](Retain-speed-Cornerboost)  
+[**Reverse leniency**](Reverse-leniency)  
 [**Solid Blockboost protection**](Solid-Blockboost-protection)  
 [**Superdash Steering protection**](Superdash-Steering-protection)  
 [**Super over Walljump**](Super-over-Walljump)  
