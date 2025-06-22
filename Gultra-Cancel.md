@@ -9,6 +9,6 @@ Firstly, the tweak modifies the `OnCollideV` and `DashCoroutine` methods in orde
 - there is speed saved (saved speed is set to _null_ on dash begin)
 - player is not on ground
 - `Speed.Y` is _0_
-- `DashDir.Y` is _0_ (diagonal dash is converted to horizontal when ultra-boost is gained)
+- `DashDir.Y` is _0_ (diagonal dash is normally converted to horizontal when ultra-boost is gained)
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/GultraCancel.cs)
