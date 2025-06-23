@@ -38,7 +38,8 @@
 
 ## Triggers
 [**Consistent Theo Spinner Bounce**](Consistent-Theo-Spinner-Bounce)  
-[**Setup Entity on respawn**](Setup-Entity-on-respawn)
+[**Setup Entity on respawn**](Setup-Entity-on-respawn)  
+[**Smooth Horizontal Alignment**](Smooth-Horizontal-Alignment)
 
 ## Controllers
 [**Throwable Ceiling‐bump**](Throwable-Ceiling‐bump)
