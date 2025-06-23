@@ -5,7 +5,7 @@ When player respawns inside of the trigger, it sets exact position and speed for
 _wip_
 
 ### Settings
-- <ins>Speed (X/Y)</ins>
+- <ins>Speed X/Y</ins>
 - <ins>Whitelist</ins>
 - <ins>Blacklist</ins>
 
