@@ -1,5 +1,5 @@
 ### General info
-Auto Slowfall forces full-height for all jumps and bounces.
+Forces full-height for all jumps and bounces.
 
 ### Purpose
 Accidental short-jumping is often an issue in some maps:
