@@ -10,8 +10,8 @@ There are some unfavorable cases related to block triggering:
 All of these are usually unintended by mappers.
 
 ### Settings
-- <ins>Climbtrigger on Dash</ins> - allows block triggering while dashing
-- <ins>Instant upward Climbtrigger</ins> - allows block triggering while flying up
+- <ins>Climbtrigger on Dash</ins> - allows to trigger blocks while dashing
+- <ins>Instant upward Climbtrigger</ins> - allows to trigger blocks while flying up
 
 ### Implementation
 The tweak uses its own variable called `safeClimbtriggerDir` to define player's `climbTriggerDir` (which represents left as -1, right as 1 and none as 0). This variable sets its value to:
