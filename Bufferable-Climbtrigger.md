@@ -18,8 +18,6 @@ The tweak uses its own variable called `safeClimbtriggerDir` to define player's 
 - vanilla `climbTriggerDir` on `ClimbTrigger` method call
 - player's `Facing` on climbjumps, on `NormalUpdate` while <ins>Instant upward Climbtrigger</ins> is enabled, and on `DashUpdate` while <ins>Climbtrigger on Dash</ins> is enabled.
 
-if `safeClimbtriggerDir` is directed into the solid
-
 Additionally, the tweak redefines responses of several methods related to solid grabbing:
 - `Player.IsRiding` returns true if `useOrigCheck` is false and `safeClimbtriggerDir` is directed into the solid
 - `GetPlayerClimbing`, vanilla and VivHelper CoreBlock's `WindUpPlayerCheck` return a nearest `Player` to the solid if `safeClimbtriggerDir` is directed into the solid
