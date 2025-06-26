@@ -10,10 +10,10 @@ Wall boosters are extraordinarily inconsistent due to:
 These factors often cause insufficient or excessive jump height, which is often unintended by mappers.
 
 ### Settings
-- <ins>Instant acceleration</ins>
-- <ins>Custom acceleration</ins>
-- <ins>Consistent blockboost</ins>
-- <ins>Bufferable max-jumps</ins>
+- <ins>Instant acceleration</ins> - makes player speed accelerate instantly, ignores <ins>Custom acceleration</ins> if enabled
+- <ins>Custom acceleration</ins> - customizes player speed acceleration
+- <ins>Consistent blockboost</ins> - whether any blockboost received from the Wall Booster should be max non-reliant on current player speed
+- <ins>Bufferable max-jumps</ins> - makes max-height jumps off Wall Boosters' top corners bufferable
 
 ### Implementation
 _wip_
