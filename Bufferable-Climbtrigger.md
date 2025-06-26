@@ -15,8 +15,8 @@ All of these are usually unintended by mappers.
 
 ### Implementation
 The tweak uses its own variable called `safeClimbtriggerDir` to define player's `climbTriggerDir` (which represents left as -1, right as 1 and none as 0). This variable sets its value to:
-- a vanilla `climbTriggerDir` on `ClimbTrigger` method call
-- a player's `Facing` on climbjumps, on `NormalUpdate` while <ins>Instant upward climb-activation</ins> is enabled, and on `DashUpdate` while <ins>Climbtrigger on Dash</ins> is enabled.
+- vanilla `climbTriggerDir` on `ClimbTrigger` method call
+- player's `Facing` on climbjumps, on `NormalUpdate` while <ins>Instant upward climb-activation</ins> is enabled, and on `DashUpdate` while <ins>Climbtrigger on Dash</ins> is enabled.
 
 if `safeClimbtriggerDir` is directed into the solid
 
