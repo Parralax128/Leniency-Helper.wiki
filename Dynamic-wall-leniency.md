@@ -1,11 +1,11 @@
 ### General info
-Extends walljump/wallbounce range depending on player speed.
+Extends walljump, climbjump or wallbounce range depending on player speed.
 
 ### Purpose
 _wip_
 
 ### Settings
-- <ins>Wall leniency timing</ins>
+- <ins>Wall leniency timing</ins> - time player must spend to cover the walljump range
 - <ins>Count time in frames</ins>
 
 ### Implementation
