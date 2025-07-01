@@ -5,8 +5,8 @@ Extends corner correction range depending on player speed.
 _wip_
 
 ### Settings
-- <ins>Floor correction timing</ins> - time player must spend to cover the floor corner correction range (moves player vertically)
-- <ins>Wall correction timing</ins> - the same but for the wall corner correction range (moves player horizontally)
+- <ins>Floor correction timing</ins> - time player must spend to cover the floor corner correction range (player is moved vertically)
+- <ins>Wall correction timing</ins> - the same but for the wall corner correction range (player is moved horizontally)
 
 ### Implementation
 _wip_
