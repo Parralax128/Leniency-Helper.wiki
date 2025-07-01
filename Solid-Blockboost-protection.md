@@ -5,7 +5,7 @@ Makes solids able to grant blockboosts for a <ins>Protection time</ins> on stop.
 _wip_
 
 ### Settings
-- <ins>Protection time</ins>
+- <ins>Protection time</ins> - time solids save their blockboost after stop for
 - <ins>Count time in frames</ins>
 
 ### Implementation
