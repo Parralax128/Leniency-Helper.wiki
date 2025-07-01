@@ -8,7 +8,7 @@ _wip_
 ### Settings
 - <ins>Protected jump direction</ins>
 - <ins>Protected dash direction</ins>
-- <ins>Protection time</ins>
+- <ins>Protection time</ins> - time directions are saved for
 - <ins>Count time in frames</ins>
 
 ### Implementation
