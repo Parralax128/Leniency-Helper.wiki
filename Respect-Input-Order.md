@@ -11,7 +11,7 @@ Sometimes moves are performed not in the order player inputted them due to diffe
 
 ### Implementation
 As said before, the tweak introduces the input queue. It consists of lists of different inputs pressed at exact frame.
-Then for each input `consumed` is set to last element of the queue containing the input (`consumed` set to _true_ normally means the input cannot be pressed).
+Then for each input `consumed` is set to last element of the queue **not** containing the input (`consumed` set to _true_ normally means the input cannot be pressed).
 After update, every input of the last element is checked: in case its buffer timer is expired, the element gets removed from the queue.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RespectInputOrder.cs)
