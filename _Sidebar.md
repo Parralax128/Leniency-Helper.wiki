@@ -31,6 +31,7 @@
 [**No failed tech**](No-failed-tech)  
 [**Refill dash in-coyote**](Refill-dash-in‐coyote)  
 [**Remove Dreamblock Corner correction**](Remove-Dreamblock-Corner-correction)  
+[**Respect Input Order**](Respect-Input-Order)  
 [**Retain speed Cornerboost**](Retain-speed-Cornerboost)  
 [**Solid Blockboost protection**](Solid-Blockboost-protection)  
 [**Superdash Steering protection**](Superdash-Steering-protection)  
