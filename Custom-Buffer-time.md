@@ -7,7 +7,7 @@ Extending buffer window makes moves less punishing, especially for input dense m
 ### Settings
 - <ins>Jump buffer time</ins>
 - <ins>Dash buffer time</ins>
-- <ins>Demo buffer time</ins>
+- <ins>Demodash buffer time</ins>
 - <ins>Count time in frames</ins>
 
 ### Implementation
