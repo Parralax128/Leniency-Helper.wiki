@@ -7,7 +7,6 @@ Accidental unextended tech sometimes makes gameplay frustrating, especially in i
 ### Settings
 - <ins>Force wait for refill</ins> - if enabled, the tweak bypasses all additional checks, cancelling supers/hypers unless a dash is refilled.  
 - <ins>Buffer timing</ins> - customizable buffer time for jump in extended tech
-- <ins>Count time in frames</ins>
 
 ### Implementation
 The tweak adds a custom check before `SuperJump` in `DashUpdate`. If this check returns _false_, super/hyper won't be performed at the current frame, thus jump could be buffered (unless the jump button is released). The check itself returns _true_ under one of the following conditions:
