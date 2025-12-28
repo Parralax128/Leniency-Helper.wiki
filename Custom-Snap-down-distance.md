@@ -6,7 +6,7 @@ _wip_
 
 ### Settings
 - <ins>Static snap down distance</ins> - distance player can be snapped down to the ground from
-- <ins>Dynamic snap down distance</ins> - whether snap down distance should depend on player speed
+- <ins>Distance mode</ins> - decides whether snap down distance should depend on player speed or use the static value
 - <ins>Snap down timing</ins> - time that player must spend to cover the snap down distance with their vertical speed
 
 ### Implementation
