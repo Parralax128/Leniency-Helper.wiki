@@ -8,7 +8,6 @@ _wip_
 - <ins>Static snap down distance</ins> - distance player can be snapped down to the ground from
 - <ins>Dynamic snap down distance</ins> - whether snap down distance should depend on player speed
 - <ins>Snap down timing</ins> - time that player must spend to cover the snap down distance with their vertical speed
-- <ins>Count time in frames</ins>
 
 ### Implementation
 _wip_
