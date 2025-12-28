@@ -5,8 +5,8 @@ In vanilla, player can be snapped down to the ground during the dash within a di
 _wip_
 
 ### Settings
-- <ins>Static snap down distance</ins> - distance player can be snapped down to the ground from
-- <ins>Distance mode</ins> - decides whether snap down distance should depend on player speed or use the static value
+- <ins>Static distance</ins> - distance player can be snapped down to the ground from
+- <ins>Distance mode</ins> - decides whether snap down distance should depend on player speed and <ins>Snap down timing</ins> or just use the <ins>Static distance</ins>
 - <ins>Snap down timing</ins> - time that player must spend to cover the snap down distance with their vertical speed
 
 ### Implementation
