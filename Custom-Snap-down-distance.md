@@ -11,6 +11,6 @@ Dynamic snap down distance allows to fix the horizontal dash timings at high ver
 - <ins>Snap down timing</ins> - time that player must spend to cover the snap down distance with their vertical speed
 
 ### Implementation
-The tweak simply replaces the existing vanilla snap down distance with one from the settings. The distance is calculated based on the player's `Speed` if _Dynamic distance mode_ is set.
+The tweak simply replaces the existing vanilla snap down distance with one from the settings. The distance is calculated based on the player's `Speed` if _**Dynamic**_ <ins>Distance mode</ins> is set.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/CustomSnapDownDistance.cs)
