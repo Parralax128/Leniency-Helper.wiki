@@ -9,7 +9,6 @@ _wip_
 - <ins>Protected jump direction</ins>
 - <ins>Protected dash direction</ins>
 - <ins>Protection time</ins> - time directions are saved for
-- <ins>Count time in frames</ins>
 - <ins>Affect Feathers</ins>
 - <ins>Affect Superdashes</ins>
 
