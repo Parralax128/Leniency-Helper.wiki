@@ -7,7 +7,7 @@ Restrictive delay required for a climbtrigger often creates pesky timings those 
 - At the same time wait for a block to become triggerable (like a zip mover or a core block)
 
 ### Settings
-- <ins>Trigger Delay</ins> - the maximal time gap (delay) between the end of player riding the solid and the climbtrigger
+<ins>Trigger Delay</ins> - the maximal time gap (delay) between the end of player riding the solid and the climbtrigger
 
 ### Implementation
 The tweak attaches a new `DelayedClimbtriggerComponent` to every `Solid`. The component introduces a timer when player is riding the solid (grabbing or standing on top). After that the tweak uses existing hooks from `BufferableClimbtrigger` to return the `Player` found instead of _null_ as the timer lasts.
