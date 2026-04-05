@@ -7,7 +7,6 @@ Backboosts are quite tight, which is mostly caused by required timed press and r
 ### Settings
 - <ins>Early backboost timing</ins> - time period, during which opposite directional inputs are saved until the holdable throw becomes possible
 - <ins>Late backboost timing</ins> - the same but related to backboosts after the moment holdable throw becomes possible
-- <ins>Count time in frames</ins>
 
 ### Implementation
 Every frame the tweak calculates `saveDuration` (the time for directional inputs are preserved for), as well as checking for player `moveX` (horizontal input). `saveDuration` becomes <ins>Early backboost timing</ins> during the pickups or while `minHoldTimer` lasts, otherwise becoming <ins>Late backboost timing</ins>. If right direction is pressed, the tweak introduces `rightTimer` for `saveDuration`, on the other hand introducing `leftTimer` for the same time. Afterwards the tweak overrides player `Facing` and `Input.MoveY` on Throws in order to perform a backboost. `Facing` is overriden if opposite direction's timer hasn't ended up; and `Input.MoveY` is replaced with _0_ in order to prevent neutral drops in case `Facing` replacement happened.  
