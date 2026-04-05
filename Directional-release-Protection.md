@@ -17,7 +17,6 @@ In the context of supedashes and feather, early directional input releases resul
 - <ins>Affect Superdashes</ins> - toggle superdash-related functionality
 
 ### Implementation
-Every frame the tweak checks for the directions pressed both for _Move_ and _Aim_ (_Move_ is for jumps and _Aim_ is for dashes, boosters, superdash & feather aim). The code introduces separated timers (for X/Y axes and _Move/Aim_) when directional inputs are held.
-The saved directions are only used at player not inputting directions and the appropriate timer lasting.
+Every frame the tweak checks for the directions pressed both for _Move_ and _Aim_ (_Move_ is for jumps and _Aim_ is for dashes, boosters, superdash & feather aim). The code introduces separated timers (for X/Y axes and _Move/Aim_) when directional inputs are held, and these timers are being consumed only when said inputs are released.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DirectionalReleaseProtection.cs)
