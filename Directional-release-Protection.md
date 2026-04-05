@@ -4,7 +4,8 @@ Dashes/jumps consume these saved inputs. Optionally affects feathers and superda
 
 ### Purpose
 A lot of directional-heavy tech (reverse wave/superdashes, optimized speedtech) relies on said inputs being held for multiple consecutive frames, which is often ignored by mappers. Resulting gameplay segments suffer from awkward release timings, which are required to avoid redirects and unwanted neutral inputs, and these become progressively tighter as density increases.
-In a context of supedashes and feather, early directional input releases result in unexpected movement angles, which are usually impossible to react to because of visual unreadability due to rapid movement (very common in speedtech-heavy superdash gameplay) and/or tight active time limitations.
+
+In the context of supedashes and feather, early directional input releases result in unexpected movement angles, which are usually impossible to react to because of visual unreadability due to rapid movement (very common in speedtech-heavy superdash gameplay) and/or tight active time limitations.
 
 ### Settings
 - <ins>Protected jump direction</ins>
