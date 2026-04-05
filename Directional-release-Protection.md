@@ -1,6 +1,6 @@
 ### General info
 Saves dash aim and jump direction for <ins>Protection time</ins> even if the directional inputs are released.  
-Dashes/jumps consume these saved inputs. Optionally affects feathers and superdashes, ensuring sucessfull snapping onto 
+Dashes/jumps consume these saved inputs. Optionally affects feathers and superdashes, ensuring sucessfull 8-directional snapping for <ins>Protection time</ins>.
 
 ### Purpose
 A lot of directional-heavy tech (reverse wave/superdashes, optimized speedtech) relies on said inputs being held for multiple consecutive frames, which is often ignored by mappers. Resulting gameplay segments suffer from awkward release timings, which are required to avoid redirects and unwanted neutral inputs, and these become progressively tighter as density increases.
