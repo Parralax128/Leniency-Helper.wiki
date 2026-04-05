@@ -3,14 +3,14 @@ Saves dash aim and jump direction for <ins>Protection time</ins> even if the dir
 Dashes/jumps consume these saved inputs.
 
 ### Purpose
-_wip_
+A lot of rapid directional-heavy tech relies on input releasing, which is often ignored, thus resulting in unwanted tight release timings especially in a context of input dense gameplay.
 
 ### Settings
 - <ins>Protected jump direction</ins>
 - <ins>Protected dash direction</ins>
 - <ins>Protection time</ins> - time directions are saved for
-- <ins>Affect Feathers</ins>
-- <ins>Affect Superdashes</ins>
+- <ins>Affect Feathers</ins> - 
+- <ins>Affect Superdashes</ins> - 
 
 ### Implementation
 _wip_
