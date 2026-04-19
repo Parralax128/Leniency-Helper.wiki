@@ -18,7 +18,7 @@
 [**Directional release Protection**](Directional-release-Protection)  
 [**Disable Backboost**](Disable-Backboost)  
 [**Disable forcemoved tech**](Disable-forcemoved-tech)  
-[**Dynamic Corner correction**](Dynamic-Corner-correction)  
+[**Dynamic corner correction**](Dynamic-Corner-correction)  
 [**Dynamic wall leniency**](Dynamic-wall-leniency)  
 [**Extend Buffer on Freeze and Pickup**](Extend-Buffer-on-Freeze-and-Pickup)  
 [**Extend Dash Attack on Pickup**](Extend-Dash-Attack-on-Pickup)  
