@@ -1,8 +1,8 @@
 ### General info
-Extends corner correction range depending on player speed.
+Extends corner correction range depending on movement speed.
 
 ### Purpose
-Fixed corner correction range makes dashes on high speed become pesky timings, limiting the range of possible moves for mappers. The tweak allows to make high-speed dash tech like wallbounces or supers while keeping them reasonably lenient.
+Constant corner correction range makes associated high speed moves exceptionally difficult to time without proper setups, thus limiting mappers and/or resulting in unexpected tight timings. This tweak dynamically adjusts said timings, matching them with similar normal speed moves.
 
 ### Settings
 - <ins>Floor correction timing</ins> - time player must spend to cover the floor corner correction range (player is moved vertically)
