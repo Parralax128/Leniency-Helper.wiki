@@ -7,8 +7,8 @@ While dash freeze can be considered a leniency mechanic (as it provides addition
 From the point of in-game timers, this tweak performs similarly to freezeframeless exvar option, thus it serves as an alternative that doesn't affect input density.
 
 ### Settings
-- <ins>Extend buffer on Freeze</ins>
-- <ins>Extend buffer on Pickup</ins>
+- <ins>Extend buffer on Freeze</ins> - whether buffers bypass freezeframes
+- <ins>Extend buffer on Pickup</ins> - whether buffers bypass pickup animations
 
 ### Implementation
 _wip_
