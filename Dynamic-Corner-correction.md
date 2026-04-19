@@ -9,8 +9,10 @@ Constant corner correction range makes associated high speed moves exceptionally
 - <ins>Wall correction timing</ins> - same but for walls (works when player is moving horizontally)
 
 ### Implementation
-The tweak hooks into player `OnCollideH` and `OnCollideV` methods, replacing vanilla corner correction with one calculated by the tweak, based of maximum between current player speed and the `beforeDashSpeed`.
+The tweak hooks into player `OnCollideH` and `OnCollideV` methods, replacing vanilla corner correction with one calculated by the tweak, based of maximum between current player speed and the `beforeDashSpeed`. The corner correction formula effectively becomes `max(originalValue, speed * time)`, where `time` is simply the timing from appropriate setting `speed` is current player `Speed` or `beforeDashSpeed` under a couple of conditions:  
+- it is greater than the current `Speed` on current axis
+- player is dashing (its `State` is 2, 4 or 5)
 
-Diagonal dashes bypasses this hook.
+Diagonal dashes bypass this hook.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DynamicCornerCorrection.cs)
