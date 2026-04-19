@@ -2,7 +2,7 @@
 Extends corner correction range depending on movement speed.
 
 ### Purpose
-Constant corner correction range makes associated high speed moves exceptionally difficult to time without proper setups, thus limiting mappers and/or resulting in unexpected tight timings. This tweak dynamically adjusts said timings, matching them with similar normal speed moves.
+Constant corner correction range makes associated high speed moves exceptionally difficult to time without proper setups, thus limiting mappers and resulting in unexpected tight timings. This tweak dynamically adjusts said timings, matching them with similar normal speed moves.
 
 ### Settings
 - <ins>Floor correction timing</ins> - how much time player has to spend in order to cover corner correction range for floors (works when player is moving vertically)
