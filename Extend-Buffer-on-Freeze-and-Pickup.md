@@ -12,9 +12,9 @@ From the point of in-game timers, this tweak performs similarly to freezeframele
 
 ### Implementation
 The tweak separates pickup logic from the freezing logic.  
-It hooks `Celeste.Freeze` method to add the freeze time to the inputs' buffer counters (if they are not zero).  
+It hooks `Celeste.Freeze` method to add the freeze time to the inputs' buffer counters (unless are zero).  
 Speaking about pickups, the tweak hooks into the player's `PickupCoroutine` to track the exact pickup delay applied. Then, on each update, the tweak checks for the first frame of `StPickup` to start a timer for aforementioned `pickupDelay`.
-While in `StPickup`, pressed inputs' buffer counters are extended by the pickup timer left. 
+While in `StPickup`, pressed inputs' buffer counters are extended by the pickup timer left.  
 Extended inputs get their corresponding boolean switches flipped so they are not extended multiple times. The switches are reset at the first frame of `StPickup`.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ExtendBufferOnFreezeAndPickup.cs)
