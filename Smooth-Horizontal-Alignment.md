@@ -8,7 +8,7 @@ As a side-effect, it could be used to simulate fall cutscenes (as in the Mirror 
 
 ### Settings
 - <ins>Direction</ins> - required vertical velocity sign
-- [Easing](https://media.discordapp.net/attachments/1258783814226804766/1263882624623968366/image.png?ex=685a1dab&is=6858cc2b&hm=e8b645e27955346276783cb3319b74b77075c346caa402ccefd294614124ef52&=&format=webp&quality=lossless&width=1661&height=1279) - horizontal smoothing mode
+- <ins>Easing</ins> - horizontal smoothing mode
 
 ### Usage guide
 - Place a trigger before the moment you'd want to have player horizontal position setupped
