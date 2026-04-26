@@ -4,7 +4,7 @@ The tweak introduces an input queue, restricting input presses unless buffer tim
 The "inputs" here means dash, jump, demo and grab.
 
 ### Purpose
-Sometimes moves are performed not in the order player inputted them due to different reasons, for example, a dreamhyper converting into jump->dash because of the dash cooldown, or an ultra becoming unintended gultra. The tweak prevents such cases
+Sometimes moves are performed not in the order player inputted them due to different reasons, for example, a dreamhyper converting into jump + dash because of the dash cooldown, or an ultra becoming unintended gultra. The tweak prevents such cases
 
 ### Settings
 <ins>Affect Grab</ins> - whether tweak should take grab into account as well as restrict its presses.
