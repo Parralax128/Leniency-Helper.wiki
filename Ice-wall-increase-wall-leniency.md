@@ -8,6 +8,7 @@ Ice walls are often used to indicate wallbounceable/jumpable surfaces, however t
 <ins>Additional wall leniency</ins>
 
 ### Implementation
-_wip_
+The tweak implements pretty much пиздец блять im not capable of describing this ебное hooking spaghetti.  
+TLDR: the code is 100% stable and campatible with other mods like Extended variants and Shroom helper.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
