@@ -5,8 +5,7 @@ Places player onto the wall if they are trying to grab it within distance covera
 _wip_
 
 ### Settings
-- <ins>Approach time</ins>
-- <ins>Count time in frames</ins>
+<ins>Approach time</ins>
 
 ### Implementation
 _wip_
