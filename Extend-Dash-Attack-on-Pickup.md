@@ -10,6 +10,8 @@ This tweak makes dream smuggles (along with similar kevin, button, etc interacti
 <ins>Extend time</ins> - how much extra frames of dash attack player receives on pickup
 
 ### Implementation
-_wip_
+The tweak simply hooks the `Player.Pickup` method to add the <ins>Extend timing</ins> to the `dashAttackTimer` in under a couple of conditions:
+- the timer has not expired yet
+- the pickup was successfully performed 
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ExtendDashAttackOnPickup.cs)
