@@ -12,6 +12,7 @@ The tweak deeply hooks into `Player.WallJumpCheck` to replace default wall lenie
 At first, a special `GetNewLeniency` method which accounts for vanilla and [Shroom Helper's](https://github.com/CommunalHelper/ShroomHelper/blob/dev/Code/Entities/AttachedIceWall.cs) ice walls and also for **Dynamic wall leniency** from [another tweak](https://github.com/Parralax128/Leniency-Helper/wiki/Dynamic-wall-leniency). It works as follows:  
 - it replaces the given default value with one from **Dynamic wall leniency** tweak when player `Speed` is opposite to the check direction or when player is performing a wallbounce (`player.DashAttacking` and `player.SuperWallJumpAngleCheck`)
 - then the tweak scans the wall leniency range (accounting for <ins>Additional wall leniency</ins>) for a `WallBooster` or an `AttachedIceWall` facing towards the player. The <ins>Additional wall leniency</ins> is added to the existing leniency if such is found.  
+
 лвыаодлываофлдавы
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
