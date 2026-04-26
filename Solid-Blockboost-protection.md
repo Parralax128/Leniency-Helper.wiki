@@ -1,12 +1,11 @@
 ### General info
-Makes solids able to grant blockboosts for a <ins>Protection time</ins> on stop.
+Makes solids able to grant blockboosts for <ins>Protection time</ins> on stop.
 
 ### Purpose
 _wip_
 
 ### Settings
-- <ins>Protection time</ins> - time solids save their blockboost after stop for
-- <ins>Count time in frames</ins>
+<ins>Protection time</ins> - time solids save their blockboost after stop for
 
 ### Implementation
 _wip_
