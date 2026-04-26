@@ -6,10 +6,8 @@ Ice walls are often used to indicate wallbounceable/walljumpable surfaces, howev
 
 Taking a different approach from optional Better Ice Walls mod, this tweak forcefully extends _wallbounce_/_walljump_ range for surfaces with attached ice walls, thus compensating for unclear visual performance and turning these entities into optional leniency enchanters.
 
-
 ### Settings
 <ins>Additional wall leniency</ins> - extra range, that player receives from surfaces with attached ice walls
-
 
 ### Implementation
 The tweak deeply hooks into `Player.WallJumpCheck` to replace default _wall leniency_ range while still reliably checking against spikes and preserving the wall bouncing properties.  
