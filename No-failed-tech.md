@@ -6,7 +6,6 @@ _wip_
 
 ### Settings
 - <ins>Protected tech time</ins> - timing after the end of the dash during which supers/hypers become possible
-- <ins>Count time in frames</ins>
 
 ### Implementation
 _wip_
