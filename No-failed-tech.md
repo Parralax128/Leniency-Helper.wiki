@@ -5,7 +5,7 @@ Allows to perform supers/hypers for a little time after the dash end.
 _wip_
 
 ### Settings
-- <ins>Protected tech time</ins> - timing after the end of the dash during which supers/hypers become possible
+<ins>Protected tech time</ins> - timing after the end of the dash during which supers/hypers become possible
 
 ### Implementation
 _wip_
