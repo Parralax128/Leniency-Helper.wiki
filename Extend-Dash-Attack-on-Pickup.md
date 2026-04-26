@@ -7,7 +7,7 @@ Quite a lot of holdable tech related to other entities relies on dash cancelling
 This tweak makes dream smuggles (along with similar kevin, button, etc interactions) significantly more approachable.
 
 ### Settings
-<ins>Extend time</ins> - how much extra frames of dash attack player receives on pickup
+<ins>Extend time</ins> - how much extra time of dash attack player receives on pickup
 
 ### Implementation
 The tweak simply hooks the `Player.Pickup` method to add the <ins>Extend timing</ins> to the `dashAttackTimer` under a couple of conditions:
