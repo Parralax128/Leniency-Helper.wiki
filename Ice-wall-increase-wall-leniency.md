@@ -8,7 +8,9 @@ Ice walls are often used to indicate wallbounceable/jumpable surfaces, however t
 <ins>Additional wall leniency</ins>
 
 ### Implementation
-The tweak implements pretty much пиздец блять im not capable of describing this ебное hooking spaghetti.  
-TLDR: the code is 100% stable and campatible with other mods like Extended variants and Shroom helper.
+The tweak deeply hooks into `Player.WallJumpCheck` to replace default wall leniency range while staying stable at checking against spikes and preserving the wall bouncing properties.  
+At first, a special `GetNewLeniency` method is introduced accounting for the **Dynamic wall leniency** from [another twek](https://github.com/Parralax128/Leniency-Helper/wiki/Dynamic-wall-leniency) and both vanilla ice walls (`WallBoosters`) and [Shroom Helper's attached alternatives](https://github.com/CommunalHelper/ShroomHelper/blob/dev/Code/Entities/AttachedIceWall.cs). It follow certain set of rules when calculating new wall leniency:
+- it replaces the given default value with one from **Dynamic wall leniency** tweak when player `Speed` is opposite to the check direction or when player is performing a wallbounce (`player.DashAttacking` and `player.SuperWallJumpAngleCheck`)
+- then the tweak scans the wall leniency range (accounting for <ins>Additional wall leniency</ins>) for a `WallBooster` or an `AttachedIceWall` facing towards the player
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
