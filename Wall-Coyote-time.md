@@ -1,12 +1,11 @@
 ### General info
-Adds special coyote time given by walls, which allows to perform walljumps, climbjumps and wallbounces for <ins>Wall coyote time</ins> after leaving the wall.
+Adds special coyote time given by walls, which allows to perform walljumps, climbjumps and wallbounces for <ins>Wall coyote time</ins> after leaving a wall.
 
 ### Purpose
 _wip_
 
 ### Settings
-- <ins>Wall coyote time</ins>
-- <ins>Count time in frames</ins>
+<ins>Wall coyote time</ins>
 
 ### Implementation
 _wip_
