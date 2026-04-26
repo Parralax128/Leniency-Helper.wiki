@@ -5,8 +5,7 @@ Makes unbuffered cornerboosts possible by preserving player's speed for <ins>Ret
 _wip_
 
 ### Settings
-- <ins>Retain time</ins> - time cornerboost momentum is saved for
-- <ins>Count time in frames</ins>
+<ins>Retain time</ins> - time cornerboost momentum is saved for
 
 ### Implementation
 _wip_
