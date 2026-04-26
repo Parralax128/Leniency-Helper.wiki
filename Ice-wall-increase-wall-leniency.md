@@ -20,6 +20,11 @@ Initially, a special `orig` boolean switch is introduced. When set to _true_ the
 #### Pass 1:
 The game uses special boolean `flag` to determine whether to use default _wall leniency_ (3px in vanilla) or the _wallbounce leniency_ (5px in vanilla). At first, it is set _true_ in case player can perform a wallbounce. The tweak saves `flag` to a `trueFlag` before it could be reset to _false_ in case of spikes nearby.  
 
-Then the hook injects `GetNewLeniency` for both default _wall leniency_ and _wallbounce leniency_, saving the default _wall leniency_ (or overriding it with the default _wallbounce leniency_saving the original values (_wallbounce leniency_ overrides the value is .
+Then the hook injects `GetNewLeniency` for both default _wall leniency_ and _wallbounce leniency_, saving default _wall leniency_ (or overriding it with default _wallbounce leniency_).  
+After this, right before the actual check, the tweak jumps to get the _wallbounce range_ in case false spike check prevented from this earlier. Later the `MovePlayer` method is injected. It takes custom _wall leniency_, the original value and the check direction to try to shift the player near the closest `Solid` at a distance of the original range, making sure the player won't be able to wallbounce off spiked walls.
+The hook jumps back to the start of the method after setting `orig` to _true_.
+
+#### Pass 2:
+Due to the `orig` being _true_, none of aforementioned hooks touch the existing logic. However the tweak injects another method before every `return` call to revert the player `Position` back (as it was before the `MovePlayer` shift)
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
