@@ -1,7 +1,7 @@
 ### General info
 Increases walljump/wallbounce range from Ice walls by <ins>Additional wall leniency</ins>.
 
-### purpose
+### Purpose
 Ice walls are often used to indicate wallbounceable/jumpable surfaces, however their thick texture makes walls difficult to use as visual cues for said moves. Taking a different approach from Better Ice Walls mod, this tweak extends wallbounce/walljump range for surfaces with attached ice walls, thus compensating for unclear visual performance and turning these entities into optional laniency enchanters.
 
 ### Settings
