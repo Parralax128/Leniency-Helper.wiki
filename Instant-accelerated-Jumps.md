@@ -2,7 +2,7 @@
 Sets the max walkspeed as minimum on jumps and bounces, unless no horizontal directions are held.
 
 ### Purpose
-
+Walking in general is associated with lengthy acceleration periods which results in highly variable jumping/bouncing trajectories those depend on starting player speed, the direction input timings and jump/bounce timing.
 
 ### Implementation
 _wip_
