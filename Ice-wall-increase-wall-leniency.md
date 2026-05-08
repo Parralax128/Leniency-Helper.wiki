@@ -15,7 +15,7 @@ At first, a special `GetNewLeniency` method is introduced. It accounts for vanil
 1. it replaces the given default value with one from **Dynamic wall leniency** tweak when player `Speed` is opposite to the check direction or when player is performing a wallbounce (`player.DashAttacking` and `player.SuperWallJumpAngleCheck`)
 2. then the tweak scans the _wall leniency range_ (accounting for <ins>Additional wall leniency</ins>) for a `WallBooster` or an `AttachedIceWall` facing towards the player. The <ins>Additional wall leniency</ins> is added to the existing leniency if such is found.  
 
-The `WallJumpCheck` is performed in 2 passes. The first moves the player towards the nearest `Solid` in the direction of the check. The second one performs untouched existing check for shifted coordinate returning the player back at the end.  
+The `WallJumpCheck` is performed in 2 passes. The first moves the player towards the nearest `Solid` in the direction of the check. The second one performs the original check for shifted coordinate returning the player back at the end.  
 
 Initially, a special `orig` boolean switch is introduced. When set to _true_ the method bypasses all of tweak's hooks. This switch is set to _true_ after the first pass, so the second one executes the untouched logic. It is also set to _true_ when neither of wall-leniency-related tweaks are enabled.  
 
