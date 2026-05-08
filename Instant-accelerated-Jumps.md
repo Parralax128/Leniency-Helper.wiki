@@ -8,6 +8,6 @@ The acceleration period exists mostly for aesthetical purposes, while creating a
 _P.S. "bouncing" here refers to the bounces off Puffers or Ice balls_
 
 ### Implementation
-_wip_
+The `Jump` and `Bounce` player's methods are hooked to call a custom method before them. The method sets player's `Speed` to `moveX * 90`, unless `moveX` is zero or absolute speed exceeds _90_.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/InstantAcceleratedJumps.cs)
