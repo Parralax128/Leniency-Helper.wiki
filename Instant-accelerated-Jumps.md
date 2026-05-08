@@ -11,6 +11,6 @@ _P.S. "bouncing" here refers to the bounces off Puffers or Ice balls_
 ### Implementation
 The `Jump` and `Bounce` player's methods are hooked to call a custom method before them. The method sets player's `Speed` to `moveX * 90`, unless `moveX` is zero or absolute speed exceeds _90_.  
 
-`moveX` is the move input direction (-1 for left, 1 for right, or 0 for neither). Don't be confused with facing!
+`moveX` is the move input direction (_-1_ for left, _1_ for right, or _0_ for neither). Don't be confused with facing!
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/InstantAcceleratedJumps.cs)
