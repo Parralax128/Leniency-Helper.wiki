@@ -5,8 +5,7 @@ Allows to perform reversed supers/hypers even with opposite direction pressed af
 _wip_
 
 ### Settings
-- <ins>Redirect timing</ins> - time during which player can reverse their tech
-- <ins>Count time in frames</ins>
+<ins>Redirect timing</ins> - time during which player can reverse their tech
 
 ### Implementation
 _wip_
