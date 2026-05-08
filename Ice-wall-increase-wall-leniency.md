@@ -20,13 +20,13 @@ The `WallJumpCheck` is performed in 2 passes. The first moves the player towards
 Initially, a special `orig` boolean switch is introduced. When set to _true_ the method bypasses all of tweak's hooks. This switch is set to _true_ after the first pass, so the second one executes the original logic. It is also set to _true_ when neither of wall-leniency-related tweaks are enabled.  
 
 #### Pass 1:
-The game uses special boolean `flag` to determine whether to use default _wall leniency_ (3px in vanilla) or the _wallbounce leniency_ (5px in vanilla). At first, it is set to _true_ when a wallbounce is possible. The tweak saves `flag` (as `trueFlag`) before it could be reset to _false_ on detecting spikes.  
+The game uses special boolean `flag` to determine whether to use default _wall leniency_ (3px in vanilla) or the _wallbounce leniency_ (5px in vanilla). At first, it is set to _true_ when a wallbounce is possible. The tweak saves `flag` (as `trueFlag`) before it could be reset to _false_ on detecting spikes (while filtering out ones far away from an actual wall).  
 
 Then the hook injects `GetNewLeniency` for both default _wall leniency_ and _wallbounce leniency_, saving default _wall leniency_ (or overriding it with default _wallbounce leniency_).  
-After this, right before the actual check, the tweak jumps to get the _wallbounce range_ in case false spike check prevented from this earlier. Later the `MovePlayer` method is injected. It takes custom _wall leniency_, the original value and the check direction to shift the player so they are exactly at the edge of the original leniency range relative to the wall. This ensures the upcoming Pass 2 evaluates spikes at the correct physical location, preventing the player from wallbouncing off spiked walls.
-The hook jumps back to the start of the method after setting `orig` to _true_.
+After this, right before the actual check, the tweak jumps to get the _wallbounce range_ on `trueFlag`. Later the `MovePlayer` method is injected. It accepts custom _wall leniency_, the original value and the check direction, to shift the player towards the edge of the original leniency range. This ensures that the upcoming Pass 2 evaluates spikes at the correct physical location, preventing the player from wallbouncing off spiked walls.
+While setting `orig` to _true_, the tweak jumps back to the start of the method.  
 
-#### Pass 2:
+#### Pass два:
 Due to the `orig` being _true_, none of aforementioned hooks are not getting involved into original logic. However the tweak injects another method before every `return` call to revert the player `Position` (as it was before the `MovePlayer` shift).
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
