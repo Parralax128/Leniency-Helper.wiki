@@ -1,5 +1,5 @@
 ### General info
-Sets the max walkspeed as minimum on jumps and bounces, unless any horizontal directions held are held.
+Sets the max walkspeed as minimum on jumps and bounces, unless no horizontal directions are held.
 
 ### Purpose
 
