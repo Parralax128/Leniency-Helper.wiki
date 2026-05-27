@@ -9,8 +9,8 @@ The tweak makes directional input unreliant on the jump timing (while performing
 <ins>Redirect timing</ins> - additional (past the jump) time, during which player is still allowed to reverse
 
 ### Implementation
-The tweaks hooks into `Player.SuperJump` method to calculate the speed the player would have for a reverse and also start a `RedirectTimer` for the duration of <ins>Redirect timing</ins> if player's `Facing` matches the `Speed` direction.  
+The tweaks hooks into `Player.SuperJump` method to calculate the speed the player would have for a reverse, while also starting a `RedirectTimer` for the duration of <ins>Redirect timing</ins> when player's `Facing` matches with the `Speed` direction.  
 
-Then, on each update, the tweak applies the previously calculated speed in a case of `Facing` change within `RedirectTimer`.
+During `RedirectTimer`, on each update, the tweak applies said previously calculated speed once `Facing` changes.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/LateReverses.cs)
