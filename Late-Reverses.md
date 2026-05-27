@@ -10,4 +10,4 @@ _wip_
 ### Implementation
 _wip_
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ReverseLeniency.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/LateReverses.cs)
