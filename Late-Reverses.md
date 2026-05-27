@@ -6,7 +6,7 @@ Reverse hypers/supers tend to require specific precise timing of the opposite di
 The tweak makes directional input unreliant on the jump timing (while performing said tech), significantly increasing this timing window.
 
 ### Settings
-<ins>Redirect timing</ins> - time during which player can reverse their tech
+<ins>Redirect timing</ins> - additional (past the jump) time, during which player is still allowed to reverse
 
 ### Implementation
 The tweaks hooks into `Player.SuperJump` method to calculate the speed the player would have for a reverse and also start a `RedirectTimer` for the duration of <ins>Redirect timing</ins> if player's `Facing` matches the `Speed` direction.  
