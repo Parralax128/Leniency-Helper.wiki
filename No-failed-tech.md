@@ -1,5 +1,5 @@
 ### General info
-Allows to perform supers/hypers for a little time after the dash end.
+Makes normal supers and hypers possible when player delays jump past the end of the dash.
 
 ### Purpose
 _wip_
