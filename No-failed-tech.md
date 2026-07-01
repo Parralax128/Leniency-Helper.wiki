@@ -2,10 +2,10 @@
 Makes normal supers and hypers possible when player delays jump past the end of the dash.
 
 ### Purpose
-_wip_
+Failed wave/hyper dashes are typically a consequence of late jump timings, which might happen due to both improper setups and player's mistakes. While being its own separate tech, they're typically unwanted in most scenarios. This tweak converts some of them back to sucessful tech.
 
 ### Settings
-<ins>Protected tech time</ins> - timing after the end of the dash during which supers/hypers become possible
+<ins>Protected tech time</ins> - additional jump timing after the end of the dash
 
 ### Implementation
 _wip_
