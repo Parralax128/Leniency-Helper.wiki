@@ -5,8 +5,7 @@ Makes dash refillable for a little time after leaving the ground.
 _wip_
 
 ### Settings
-- <ins>Refill coyote time</ins>
-- <ins>Count time in frames</ins>
+<ins>Refill coyote time</ins>
 
 ### Implementation
 _wip_
