@@ -1,5 +1,5 @@
 ### General Info
-The tweak introduces an input queue, restricting input presses unless buffer timer of every input before is expired or consumed (the game consumes input's buffer timer when it performs the move)
+The tweak introduces an input queue, restricting input presses unless buffer timer of every input before is expired or gets consumed (the game consumes input's buffer timer when it performs the move)
 
 The "inputs" here means dash, jump, demo and grab.
 
