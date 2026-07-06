@@ -10,8 +10,8 @@ Various gameplay scenarios result in moves performing with ordering, that doesn'
 <ins>Affect Grab</ins> - whether tweak should take grab into account, restricting this input as well. Since the tweak affects only bufferable inputs, this setting is usable only for custom-codded gimmicks that repurpose grab into a bufferable action.
 
 ### Implementation
-As said before, the tweak introduces the input queue. Each item of this queue is a list inputs, that happened on a certain frame.
-Then input pressses are restricted if they are not present in the first list of the queue. This restriction is implemented via setting input's `consumed` to true which cancells an input press for this frame (don't mess with buffer timer consumption).
+As said before, the tweak introduces the input queue. Each item of this queue is a list inputs, that happened on a certain frame. Said items exist until their buffer timer expires (thus for 0.08s by default) or game consumes them.
+The game wont's consume an input unless it's present in the oldest item of the queue. This restriction is implemented via raising respectful input's `consumed` flag. Not to be confused don't mess with buffer timer consumption).
 After update, every input of the last element is checked: in case its buffer timer is expired, the element gets removed from the queue.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RespectInputOrder.cs)
