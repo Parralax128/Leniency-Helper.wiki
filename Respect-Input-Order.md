@@ -11,7 +11,7 @@ Various gameplay scenarios result in moves performing with ordering, that doesn'
 
 ### Implementation
 As said before, the tweak introduces the input queue. Each item of this queue is a list inputs, that happened on a certain frame.
-Then for each input `consumed` is set to last element of the queue **not** containing the input (`consumed` set to _true_ normally means the input cannot be pressed).
+Then input pressses are restricted if they are not present in the first list of the queue. This restriction is implemented via setting input's `consumed` to true which cancells an input press for this frame (don't mess with buffer timer consumption).
 After update, every input of the last element is checked: in case its buffer timer is expired, the element gets removed from the queue.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RespectInputOrder.cs)
