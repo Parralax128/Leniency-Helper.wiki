@@ -12,6 +12,6 @@ Various gameplay scenarios result in moves performing with ordering, that doesn'
 ### Implementation
 As said before, the tweak introduces the input queue. Each item of this queue is a list inputs, that happened on a certain frame. Said items exist until their buffer timer expires (thus for 0.08s by default) or game consumes them.
 The game wont's consume an input unless it's present in the oldest item of the queue. This restriction is implemented via raising respectful input's `consumed` flag.
-After update, every input of /the last element is checked: in case its buffer timer is expired, the element gets removed from the queue.
+After update, The tweak checks buffer timers of all inputs in the oldest item. If one of them expires, the whole item gets removed from the queue.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RespectInputOrder.cs)
