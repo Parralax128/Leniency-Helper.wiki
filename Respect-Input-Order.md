@@ -1,16 +1,16 @@
 ### General Info
-The tweak introduces an input queue, restricting input presses unless buffer timer of every input before is expired or gets consumed (the game consumes input's buffer timer when it performs the move)
+The tweak introduces an input queue, restricting input presses until every preceding buffer timer expires or gets consumed. Thus game consumes buffer timers when said moves happen.
 
-The "inputs" here means dash, jump, demo and grab.
+The "inputs" in question dash, demo-dash, jump, and grab.
 
 ### Purpose
-Sometimes moves are performed not in the order player inputted them due to different reasons, for example, a dreamhyper converting into jump + dash because of the dash cooldown, or an ultra becoming unintended gultra. The tweak prevents such cases
+Various gameplay scenarios result in moves performing with ordering, that doesn't match the input sequence. Such cases include dash cooldown interactions (i.e. dreamhyper converting into jump + dash due to dash cooldown expiring after the jump), or input priorities (i.e. ultra converting into gultra on instant jump + dash inputs due to dashes being prioritized over jumps). The tweak prevents such cases.
 
 ### Settings
-<ins>Affect Grab</ins> - whether tweak should take grab into account as well as restrict its presses.
+<ins>Affect Grab</ins> - whether tweak should take grab into account, restricting this input as well.
 
 ### Implementation
-As said before, the tweak introduces the input queue. It consists of lists of different inputs pressed at exact frame.
+As said before, the tweak introduces the input queue. Each item of this queue is a list inputs, that happened on a certain frame.
 Then for each input `consumed` is set to last element of the queue **not** containing the input (`consumed` set to _true_ normally means the input cannot be pressed).
 After update, every input of the last element is checked: in case its buffer timer is expired, the element gets removed from the queue.
 
