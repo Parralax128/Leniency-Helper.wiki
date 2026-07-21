@@ -12,4 +12,4 @@ The tweak adds a special `SolidLiftboostComponent` to each `Platform` entity on 
 During this time period, all currently riding `Actors` gain the saved `liftspeed` on `Platform.Update`, even if native platform's `LiftSpeed` reaches _0_.
 
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/SolidBlockboostProtection.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/SolidBlockboostProtection.cs)
