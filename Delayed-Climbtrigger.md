@@ -13,4 +13,4 @@ Restrictive delay required for a climbtrigger often creates pesky timings those 
 The tweak attaches a new `DelayedClimbtriggerComponent` to every `Solid`. The component introduces a timer when player is riding the solid (grabbing or standing on top). After that the tweak uses existing hooks from `BufferableClimbtrigger` to return the `Player` found instead of _null_ as the timer lasts.
 
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DelayedClimbtrigger.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/DelayedClimbtrigger.cs)
