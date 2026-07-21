@@ -8,4 +8,4 @@ P.S. the tweak affects any forcemove, not just one gained from 2 entities
 ### Implementation
 The tweak introduces the `UnforceFacing` function that replaces the given facing with one `Input.MoveX` is pointing currently. The function is used in IL hooks for several `Player` methods: climbjumps during `Normal` and `Dash` states, `SuperJump` and `Throw` methods.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DisableForcemovedTech.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/DisableForcemovedTech.cs)
