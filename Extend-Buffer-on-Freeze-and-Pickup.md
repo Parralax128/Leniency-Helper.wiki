@@ -19,4 +19,4 @@ Extended inputs get their corresponding boolean switches flipped so they are not
   
 TLDR: all inputs pressed during the pickup animation are extended until the end of pickup animation.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ExtendBufferOnFreezeAndPickup.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/ExtendBufferOnFreezeAndPickup.cs)
