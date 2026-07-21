@@ -7,4 +7,4 @@ Backboosts often don't add any depth to gameplay. Meanwhile they can complicate 
 ### Implementation
 The tweak simply saves the player speed before the throw and sets it after.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DisableBackboost.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/DisableBackboost.cs)
