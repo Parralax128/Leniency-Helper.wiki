@@ -1,11 +1,11 @@
 ### General info
-Makes solids able to grant blockboosts for <ins>Protection time</ins> on stop.
+Makes solids able to grant blockboosts for <ins>Protection time</ins> after its movement ceases.
 
 ### Purpose
-_wip_
+While vanilla game provides 9 additional frames of blockboosts when a gimmick stops moving, it applies only when player was riding the gimmick beforehand. This tweak allows to blockboost of solids, which just finished their moving cycle, covering this missing bit of leniency.
 
 ### Settings
-<ins>Protection time</ins> - time solids save their blockboost after stop for
+<ins>Protection time</ins> - additional time after a stop, that solids save their blockboost for
 
 ### Implementation
 _wip_
