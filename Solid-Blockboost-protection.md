@@ -8,6 +8,8 @@ While vanilla game provides 9 additional frames of blockboosts when a gimmick st
 <ins>Protection time</ins> - additional time after a stop, that solids save their blockboost for
 
 ### Implementation
-_wip_
+The tweak adds a special `SolidLiftboostComponent` to each `Platform` entity on the level. When the `Platform` moves, its `SolidLiftboostComponent` saves the liftspeed for <ins>Protection time</ins>.  
+Then, on `Platform.Update`, all `Actors` those are riding the platform gain the saved `liftspeed` if native platform `LiftSpeed` becomes _0_.
+
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/SolidBlockboostProtection.cs)
