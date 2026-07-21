@@ -11,4 +11,4 @@ Failed wave/hyper dashes are typically a consequence of late jump timings, which
 The tweak introduces a special timer which starts on `DashEnd` for the <ins>Protected tech time</ins>. While it's active, the next `Jump` gets replaced with a `SuperJump`. If initiating dash was crouched or directed down-diagonally, tweak sets `Ducking` to _true_ before aforementioned `SuperJump`.  
 Crouched dash detection checks for ducking on `DashEnd`, while down-diagonal dash detection checks for `DashDir.X != 0f && DashDir.Y > 0f` on `DashCoroutine`.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/NoFailedTech.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/NoFailedTech.cs)
