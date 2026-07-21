@@ -15,4 +15,4 @@ The tweak hooks into player `OnCollideH` and `OnCollideV` methods, replacing van
 
 Diagonal dashes bypass this hook.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DynamicCornerCorrection.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/DynamicCornerCorrection.cs)
