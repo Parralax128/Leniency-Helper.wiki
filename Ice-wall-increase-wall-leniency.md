@@ -29,4 +29,4 @@ While setting `orig` to _true_, the tweak jumps back to the start of the method.
 #### Pass 2:
 Due to the `orig` being _true_, none of aforementioned hooks are not getting involved. However the tweak injects another method before every `return` call, in order to revert the player `Position` (as it was before the `MovePlayer` shift).
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/IceWallIncreaseWallLeniency.cs)
