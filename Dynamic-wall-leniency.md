@@ -11,4 +11,4 @@ Constant corner correction range makes associated high speed moves exceptionally
 The tweak only provides a public `int` function for calculating the wall leniency range leniency like this: `max(originalValue, speed * time)` where `time` is just <ins>Wall leniency timing</ins> and `speed` is the player `Speed`, or, alternatively `beforeDashSpeed` under the conditions of being greater than `Speed` and player being dash attacking.  
 The function is further called by [another tweak](https://github.com/Parralax128/Leniency-Helper/wiki/Ice-wall-increase-wall-leniency) related to wall leniency modifications.  
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DynamicWallLeniency.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/DynamicWallLeniency.cs)
