@@ -20,4 +20,4 @@ In the context of supedashes and feather, early directional input releases resul
 Every frame (including freeze frames) the tweak checks for the directions pressed both for _Move_ and _Aim_ (_Move_ is for jumps and _Aim_ is for dashes, boosters and superdash aim). The code introduces separated timers (for X/Y axes and _Move/Aim_) when directional inputs are held, and these timers are being consumed by dashes/jumps only when said inputs are released.  
 Feather aim uses separated saved aim and timer due to being a separated `VirtualJoystick` in the game code.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/DirectionalReleaseProtection.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/DirectionalReleaseProtection.cs)
