@@ -13,4 +13,4 @@ The `Jump` and `Bounce` player's methods are hooked to call a custom method befo
 
 `moveX` is the move input direction (_-1_ for left, _1_ for right, or _0_ for neither). Don't be confused with facing!
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/InstantAcceleratedJumps.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/InstantAcceleratedJumps.cs)
