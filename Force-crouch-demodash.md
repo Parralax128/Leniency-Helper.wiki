@@ -6,4 +6,4 @@ Normally, demodashes are impossible to perform while in crouch (due to a precedi
 ### Implementation
 In vanilla there is a mandatory `!Ducked` check located in the `DashBegin` method before making the player's dash crouched. The tweak hooks the method to forcibly set `Ducking` to _true_ if a demodash is performed.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ForceCrouchDemodash.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/ForceCrouchDemodash.cs)
