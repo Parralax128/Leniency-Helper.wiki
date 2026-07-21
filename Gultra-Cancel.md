@@ -11,4 +11,4 @@ Firstly, the tweak modifies the `OnCollideV` and `DashCoroutine` methods in orde
 - `Speed.Y` is _0_
 - `DashDir.Y` is _0_ (diagonal dash is normally converted to horizontal when ultra-boost is gained)
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/GultraCancel.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/GultraCancel.cs)
