@@ -14,4 +14,4 @@ As said before, the tweak introduces the input queue. Each item of this queue is
 The game wont's consume an input unless it's present in the oldest item of the queue. This restriction is implemented via raising respectful input's `consumed` flag.
 After update, The tweak checks buffer timers of all inputs in the oldest item. If one of them expires, the whole item gets removed from the queue.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RespectInputOrder.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/RespectInputOrder.cs)
