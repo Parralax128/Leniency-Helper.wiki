@@ -12,4 +12,4 @@ Extending buffer window makes moves less punishing, especially for input dense m
 ### Implementation
 When appropriate trigger or controller applies custom buffers, inputs' buffer windows are set to the custom buffers at the next frame, clearing `new buffers`. Buffer windows are reset on respawn (if the tweak isn't enabled, buffers are set to vanilla values (0.08s). If buffer windows are changed, but `new buffers` are empty the default values are set to current (instead of vanilla).
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/CustomBufferTime.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/CustomBufferTime.cs)
