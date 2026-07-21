@@ -8,4 +8,4 @@ This tweak ensures that _manual_ and demo-dreamhypers share their jump timing wi
 ### Implementation
 The tweak hooks into `DashUpdate` method bypassing the `DashDir.Y < 0.1f` check for down-diagonal dashes that normally restricts the _manual_ dreamhypers after the frame of the dash. Down-diagonal dashes are checked with `DashDir.Y > 0f && DashDir.X != 0f`
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ManualDreamhyperLeniency.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/ManualDreamhyperLeniency.cs)
