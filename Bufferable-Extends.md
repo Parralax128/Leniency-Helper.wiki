@@ -20,4 +20,4 @@ _Handles cases where dash refill can't happen due to other helpers._
 
 Enabling <ins>Force wait for refill</ins> setting leaves only the dash count check.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/BufferableExtends.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/BufferableExtends.cs)
