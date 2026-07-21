@@ -25,4 +25,4 @@ Additionally, the tweak redefines responses of several methods related to solid 
 
 _Different solid use different methods to check if the player is grabbing them, so, unfortunately, the tweak isn't gonna work with custom-coded solids that don't use vanilla check methods._
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/BufferableClimbtrigger.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/<img width="653" height="882" alt="image" src="https://github.com/user-attachments/assets/01a1985b-b578-4dfe-947a-47e71b552a3e" />/Source/Tweaks/BufferableClimbtrigger.cs)
