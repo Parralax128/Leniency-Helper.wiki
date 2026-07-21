@@ -14,4 +14,4 @@ The tweak simply hooks the `Player.Pickup` method to add the <ins>Extend timing<
 - the timer has not expired yet
 - the pickup was successfully performed 
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/ExtendDashAttackOnPickup.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/ExtendDashAttackOnPickup.cs)
