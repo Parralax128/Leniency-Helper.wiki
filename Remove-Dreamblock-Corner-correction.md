@@ -7,4 +7,4 @@ Being a solid entity, dreamblock triggers corner correction mechanics whenever t
 ### Implementation
 The tweak hooks `OnCollideH` and `OnCollideV` methods responsible for corner correction, cancelling them if the player collides with a dream block. This collision check is offset by 1 pixel towards player's current `Speed` to allow entering. The tweak also prevents auto-ducking into 1-tile gaps when it would get prioritized over entering a dreamblock.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RemoveDBlockCCorrection.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/RemoveDBlockCCorrection.cs)
