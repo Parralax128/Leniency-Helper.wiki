@@ -12,4 +12,4 @@ Basically, dashbounce timing is a gap between `varJumpTime` (which grants consta
 
 On `DashEnd`, tweak performs a `canDashbounce` check, granting 0.05s of `varJumpTimer` on success and 0 on failure and resetting the canDashbounce afterwards.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/CustomDashbounceTiming.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/CustomDashbounceTiming.cs)
