@@ -9,4 +9,4 @@ Vanilla cancels speed retention unless player speed is co-directed with their fa
 
 Additionally, the tweak increases the horizontal distance of `CollideCheck` (wall collision detection) from 1 to 4 pixels.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/BackwardsRetention.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/BackwardsRetention.cs)
