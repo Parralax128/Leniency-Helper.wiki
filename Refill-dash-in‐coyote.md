@@ -12,4 +12,4 @@ A special `RefillCoyoteComponent` Player component is introduced, hosting the `R
 Then the component refills player's dash as `dashRefillCooldownTimer` expires during the `RefillCoyoteTimer`, aborting its timer after a refill.  
 The `RefillCoyoteTimer` is also aborted on various player jump methods being `ClimbJump`, `Jump`, `SuperJump`, `WallJump` and `SuperWallJump`.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/RefillDashInCoyote.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/RefillDashInCoyote.cs)
