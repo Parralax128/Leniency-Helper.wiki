@@ -5,6 +5,6 @@ In vanilla, superdashes can only steer if the difference between aim and current
 _wip_
 
 ### Implementation
-_wip_
+Vanilla Celeste prohibits superdash steering when the cosine of an angle between the current `Speed` and the target direction is under _0.1_. The tweak hooks the `DashUpdate` method to bypass this check.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/SuperdashSteeringProtection.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/SuperdashSteeringProtection.cs)
