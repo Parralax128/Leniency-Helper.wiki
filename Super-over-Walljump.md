@@ -2,7 +2,7 @@
 Prevents accidental walljumps in favor of buffered corner-corrected supers/demohypers.
 
 ### Purpose
-_wip_
+While player usually expects their horizontal dash + jump into a solid's corner to convert into a super/demohyper, game prioritizes buffering walljumps over cornercorrecting onto the top of the solid, thus forcing player to time their jump. This tweak swaps said priorities around.
 
 ### Implementation
 _wip_
