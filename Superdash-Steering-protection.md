@@ -6,7 +6,6 @@ High-difficulty speedtech-based superdash gameplay often expects player to steer
 
 This tweak significantly reduces input density, associated with superdash turnarounds, while removing these additional timings.
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/SuperdashSteeringProtection.cs)
 ### Implementation
 Vanilla Celeste prohibits superdash steering when cosine of the angle between the current `Speed` and the target direction less than _-0.1_.  
 The tweak hooks the `DashUpdate` method to bypass this check.
