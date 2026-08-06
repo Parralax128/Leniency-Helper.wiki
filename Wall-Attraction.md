@@ -5,7 +5,7 @@ Places player onto the wall if they are trying to grab it within distance covera
 This tweak provides dynamic leniency for most moves, that require grabbing walls. It mostly affects gameplay, that implies variable trajectories (by design, such as air-movement-dependent or speedtech gameplay, or as the result of imperfect setups), which often results in being unable to reach walls, and thus frustratingly failing gimmick activations, climbjumps, lineups and other interactions. 
 
 ### Settings
-<ins>Approach time</ins>
+<ins>Approach time</ins> - the virtual time player is going to spend to reach the wall giving their current move speed
 
 ### Implementation
 The tweak simply places the player near the wall when the following conditions are satisfied:
