@@ -12,7 +12,7 @@ The tweak simply places the player near the wall when the following conditions a
 - Player not is faced opposite from the `Speed` direction
 - Player does not hold any `Holdable`
 - Player is not moving upwards (`Speed.Y >= 0`)
-- Player is not ducked or can unduck
+- Player is not ducking or can unduck
 - There is a `Solid` or `SidewaysJumpthru` within a range of <ins>ApproachTime</ins> multiplied by the speed
 - There is no `ClimbBlocker` (like ice walls)
 
