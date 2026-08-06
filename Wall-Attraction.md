@@ -8,6 +8,12 @@ This tweak provides dynamic leniency for most moves, that require grabbing walls
 <ins>Approach time</ins>
 
 ### Implementation
-_wip_
+The tweak simply places the player near the wall when the following conditions are satisfied:
+- Player is faced opposite from the `Speed` direction
+- There is no throwable held
+- Player is not moving upwards (`Speed.Y >= 0`)
+- Player is not ducked or can unduck
+- There is a `Solid` or `SidewaysJumpthru` within a range of <ins>ApproachTime</ins> multiplied by the speed
+- There is no `ClimbBlocker` (like ice walls)
 
-[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/main/Source/Tweaks/WallAttraction.cs)
+[Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/WallAttraction.cs)
