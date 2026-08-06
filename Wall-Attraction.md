@@ -2,7 +2,7 @@
 Places player onto the wall if they are trying to grab it within distance coverable in <ins>Approach time</ins>.
 
 ### Purpose
-_wip_
+This tweak provides dynamic leniency for most moves, that require grabbing walls. It mostly affects gameplay, that implies variable trajectories (by design, such as air-movement-dependent or speedtech gameplay, or as the result of imperfect setups), which often results in being unable to reach walls, and thus frustratingly failing gimmick activations, climbjumps, lineups and other wall interactions. 
 
 ### Settings
 <ins>Approach time</ins>
