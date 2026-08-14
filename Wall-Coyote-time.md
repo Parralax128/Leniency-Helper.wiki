@@ -9,7 +9,7 @@ Normal (floor) coyote time is a leniency mechanic, designed to prevent unfair fa
 
 ### Implementation
 The tweak adds a `WallCoyoteFramesComponent` to the player, setting a special `wallCoyoteTimer` along with a _wall type_ (being `Left`, `Right` or `Both`).  
-The `WallJumpCheck` is hooked to return _true_ when `wallCoyoteTimer` is ticking.`useOrigWJCheck` flag is used to ensure the `WallCoyoteFramesComponent` using the original `WallJumpCheck` method.  
-And various wall jump methods (i.e. `ClimbJump`, `WallJump` and `SuperWallJump`) are hooked to consume the `wallCoyoteTimer` and also set the player `Speed.X` to _0_ for `Both` _wall type_.
+The `WallJumpCheck` is hooked to return _true_ when `wallCoyoteTimer` is available.`useOrigWJCheck` flag is used to ensure that `WallCoyoteFramesComponent` uses the original `WallJumpCheck` method to prevent generating more coyote frames after leaving the wall.  
+Then, tweak hooks various wall jump methods (`ClimbJump`, `WallJump` and `SuperWallJump`) to consume the `wallCoyoteTimer`, while also setting player's `Speed.X` to _0_ for `Both` _wall type_ to enable completely vertical walljumps and wallboucnes.
 
 [Source code link](https://github.com/Parralax128/Leniency-Helper/blob/stable/Source/Tweaks/WallCoyoteFrames.cs)
